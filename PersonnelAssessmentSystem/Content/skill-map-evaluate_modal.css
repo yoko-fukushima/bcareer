@@ -1,0 +1,726 @@
+.table-wrapper {
+    width: 1000px;
+    height: auto;
+    max-height: 500px;
+    overflow: auto;
+    margin: auto;
+    white-space: nowrap;
+}
+
+.fas {
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.title-header {
+    border-left: 8px solid #005060;
+    padding: 0 10px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.sub-title-header {
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold !important;
+}
+
+.select-skillmap-display {
+    margin: 0 auto;
+}
+
+.partition {
+    margin: 30px 0;
+}
+
+.partition-title {
+    padding: 15px 0;
+}
+
+.partition-element {
+    margin: 20px 0px;
+}
+
+    .partition-element > * {
+        margin-bottom: 15px;
+    }
+
+.dropdown-button {
+    display: flex;
+}
+
+.select-skillmap-display > .select-time {
+    margin: 30px 0px;
+}
+
+    .select-skillmap-display > .select-time > .select-time-title {
+        padding: 0px 0px 15px 15px;
+    }
+
+.select-skillmap-display > .select-evaluation-period > .select-evaluation-period-dropdown {
+    width: 30%;
+    display: flex;
+    margin-left: -30px;
+}
+
+.form-item .form-item_ttl.half {
+    display: none;
+}
+
+.show-skill-map > .show-skill-map-header {
+    display: flex;
+    align-content: center;
+}
+
+    .show-skill-map > .show-skill-map-header > .action-header {
+        display: flex;
+        padding: 0 20px;
+    }
+
+.show-skill-map > .skill-map-name > .skill-map-title {
+    margin-bottom: 15px;
+}
+
+.show-skill-map > .skill-map-name > .skill-map-content {
+    border: 1px solid #005060;
+    background-color: white;
+    line-height: 35px;
+    padding-left: 10px;
+}
+
+.show-skill-map > .select-explanation > .select-explanation-content {
+    border: 1px solid #005060;
+    padding: 10px;
+    background-color: white;
+}
+
+    .show-skill-map > .select-explanation > .select-explanation-content > .explanation-content {
+        justify-content: left;
+        font-size: 16px;
+    }
+
+.show-skill-map > .example-of-use > .example-of-use-content {
+    border: 3px solid #ff0000;
+    background-color: white;
+    width: 40%;
+    padding: 10px !important;
+    white-space: pre-wrap;
+}
+
+    .show-skill-map > .example-of-use > .example-of-use-content > .example-content {
+        justify-content: left;
+        font-size: 16px;
+    }
+
+.tbl-criteria {
+    border-collapse: collapse;
+    text-align: center;
+    width: 60%;
+}
+
+    .tbl-criteria th {
+        background-color: #005060;
+        color: white;
+    }
+
+    .tbl-criteria th,
+    .tbl-criteria td {
+        border: 1px solid #aaa;
+    }
+
+        .tbl-criteria th:nth-child(2n),
+        .tbl-criteria td:nth-child(2n) {
+            text-align: left;
+        }
+
+        .tbl-criteria th:first-child,
+        .tbl-criteria th:nth-child(3) {
+            width: 10%;
+        }
+
+table.level-skill-map-table {
+    border-collapse: collapse;
+    text-align: center !important;
+    table-layout: fixed;
+    word-break: break-all;
+    white-space: pre-wrap;
+}
+
+    table.level-skill-map-table th {
+        border: 1px solid #ccc;
+        padding: 10px;
+        color: white;
+        background-color: #d32f2f;
+        text-align: center;
+    }
+th.level-skill-map-table-title:first-child {
+    width: 199px;
+}
+th.level-skill-map-table-title {
+    width: 200px;
+}
+
+table.level-skill-map-table td {
+    text-align: center;
+}
+
+.level-skill-map-table tr.none-first-column td {
+    border-bottom: none;
+    border-top: none;
+}
+
+.form-item_answer {
+    padding-left: unset !important;
+}
+
+.level-skill-map-table td {
+    border: 1px solid #ccc;
+}
+
+
+#check-box {
+    margin-right: 5px;
+}
+
+.current-stage {
+    background-color: #E8A9A9 !important;
+}
+
+/*_TableOverallAvarageScore*/
+/*_TableOverallAvarageScore*/
+/*_TableOverallAvarageScore*/
+.overall-avarage-score > .overall-avarage-score-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+    .overall-avarage-score > .overall-avarage-score-header.space-between {
+        justify-content: space-between;
+    }
+
+.overall-avarage-score > #sortPopup {
+    top: unset;
+    left: 72% !important;
+}
+
+.overall-avarage-score > .overall-avarage-score-header > .form-action > .display-name {
+    display: flex;
+    justify-content: right;
+    flex-wrap: wrap;
+    margin-bottom: 5px;
+    position: relative;
+}
+
+.overall-avarage-score > .overall-avarage-score-header > .score-number-header {
+    display: flex;
+    align-items: center;
+}
+
+    .overall-avarage-score > .overall-avarage-score-header > .score-number-header > .score-number {
+        color: red;
+        font-weight: bold;
+        font-size: 30px;
+        border: 1px solid #ccc;
+        height: 50px;
+        width: 75px;
+        text-align: center;
+        line-height: 50px;
+        background-color: white;
+    }
+
+.th-checked {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lbl-checkbox {
+    max-width: 100%;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.checkbox-checked {
+    width: 12px;
+    height: 12px;
+}
+
+table.red-table {
+    width: auto;
+    max-width: 1000px;
+    border-collapse: separate;
+    table-layout: fixed;
+}
+
+    table.red-table th {
+        padding: 10px;
+        text-align: center;
+        border-right: 1px solid #aaa;
+        border-bottom: 1px solid #aaa;
+    }
+
+    table.red-table td {
+        padding: 10px;
+        border-right: 1px solid #aaa;
+        border-bottom: 1px solid #aaa;
+        background-color: #f5f5f4;
+    }
+
+    table.red-table td {
+        word-wrap: break-word;
+        word-break: break-word;
+        white-space: normal;
+        overflow: hidden;
+    }
+
+
+    table.red-table thead th {
+        position: sticky;
+        top: 0;
+        background-color: #d32f2f;
+        color: white;
+        z-index: 1;
+    }
+
+    /*freeze-header-table*/
+    table.red-table tr:first-child th:nth-child(1) {
+        min-width: 150px;
+        width: 150px;
+        z-index: 2;
+    }
+
+    table.red-table tr:first-child th:nth-child(2) {
+        min-width: 150px;
+        width: 150px;
+        z-index: 2;
+    }
+
+    table.red-table tr:first-child th:nth-child(3) {
+        min-width: 100px;
+        width: 100px;
+        z-index: 2;
+    }
+
+    table.red-table tr:first-child th:nth-child(4) {
+        min-width: 300px;
+        width: 300px;
+        z-index: 2;
+    }
+
+    table.red-table th:nth-child(n+4) {
+        width: 100px;
+        min-width: 100px;
+    }
+
+.viewModalScreenLock {
+    height: 100%;
+    left: 0px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(192, 192, 192, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.viewModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    width: 35%;
+    border-radius: 3px 3px 0px 0px;
+    min-width: 400px;
+}
+
+.viewModalHeadTitle {
+    width: 100%;
+}
+
+.viewModalHead {
+    height: 64px;
+    background-color: $dark-cyan-blue;
+    position: relative;
+    border-radius: 3px 3px 0px 0px;
+    margin: 1px;
+    text-align: left !important;
+}
+
+    .viewModalHead label {
+        color: white;
+        font-size: 24px;
+        text-align: left;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        padding-left: 12px;
+    }
+
+.viewModalTableDiv {
+    padding: 30px 20px 20px;
+    border-top: solid 1px;
+    border-bottom: solid 1px;
+    border-color: rgb(234, 234, 234);
+    max-height: calc(100% - 100px);
+}
+
+.viewModalTableFrame {
+    border: 2px solid #555;
+    background-color: #fff;
+}
+
+.viewModalTableHead {
+    padding: 5px 5px;
+    background-color: #e4e4e4;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 2px solid #555;
+    border-right: 1px solid #6f6f6f;
+}
+
+.viewModalTableData {
+    border: 1px solid #6f6f6f;
+    text-align: center;
+}
+
+.viewModalTableParent {
+    padding: 10px 40px;
+    height: 100%;
+}
+
+.viewModalButtonDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    border: none !important;
+}
+
+.viewModalButtonDiv_Wide {
+    height: 80px !important;
+}
+
+.viewModalAttentionText {
+    position: absolute;
+    bottom: 44px;
+}
+
+.evaluation-grade-sub-title {
+    margin: 0px !important;
+}
+
+.tableParentTable {
+    margin-top: 10px !important;
+    max-height: 300px;
+    overflow: auto;
+}
+
+table.tableParentTableContent {
+    border-collapse: separate;
+}
+
+table.tableParentTableContent th {
+    font-weight: bold;
+    text-align: left;
+}
+
+table.tableParentTableContent th {
+    height: 60px;
+    margin: 30px auto 10px auto !important;
+    text-align: center;
+    background-color: #e4e4e4;
+}
+
+table.tableParentTableContent th {
+    border: 1px solid #aaa;
+}
+
+table.tableParentTableContent tr:hover {
+    background-color: #FFF2CC;
+    cursor: pointer;
+}
+
+table.tableParentTableContent .selected {
+    background-color: #FFCF8B !important;
+}
+
+table.tableParentTableContent tr > .consulting {
+    border-left: none;
+    border-right: none;
+}
+
+table.tableParentTableContent tr > .sales {
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+}
+
+#btn-regist-criteria {
+    height: 37px;
+}
+
+#btn-close-skill-map {
+    height: 37px;
+    margin-right: 10px;
+}
+
+/*_SearchEmployeeSkillMapModal*/
+/*_SearchEmployeeSkillMapModal*/
+/*_SearchEmployeeSkillMapModal*/
+
+.viewModalScreenLockEmployee {
+    height: 100%;
+    left: 0px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(192, 192, 192, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .viewModalScreenLockEmployee > .viewModal {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        background-color: white;
+        width: 50%;
+        border-radius: 3px 3px 0px 0px;
+        min-width: 400px;
+    }
+
+        .viewModalScreenLockEmployee > .viewModal > .viewModalHead {
+            height: 64px;
+            background-color: $dark-cyan-blue;
+            position: relative;
+            border-radius: 3px 3px 0px 0px;
+            margin: 1px;
+            text-align: left !important;
+        }
+
+            .viewModalScreenLockEmployee > .viewModal > .viewModalHead > .viewModalHeadTitle {
+                width: 100%;
+            }
+
+            .viewModalScreenLockEmployee > .viewModal > .viewModalHead > .viewModalHead label {
+                color: white;
+                font-size: 24px;
+                text-align: left;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                padding-left: 12px;
+            }
+
+        .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv {
+            padding: 30px 20px 20px;
+            border-top: solid 1px;
+            border-bottom: solid 1px;
+            border-color: #fff;
+            max-height: calc(100% - 100px);
+        }
+
+            .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv > .viewModalTableParent {
+                padding: 10px 40px;
+                height: 100%;
+            }
+
+                .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv > .viewModalTableParent > .tableParentTable {
+                    margin-top: 10px !important;
+                    border: none !important;
+                }
+
+                .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv > .viewModalTableParent > .viewModalButtonDiv {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 60px;
+                    border: none !important;
+                }
+
+                    .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv > .viewModalTableParent > .viewModalButtonDiv > #btn-regist-criteria {
+                        height: 37px;
+                    }
+
+                    .viewModalScreenLockEmployee > .viewModal > .viewModalTableDiv > .viewModalTableParent > .viewModalButtonDiv > #btn-close {
+                        height: 37px;
+                        margin-right: 10px;
+                    }
+
+table.t-employeelist th {
+    font-weight: bold;
+}
+
+table.t-employeelist th {
+    height: 60px;
+    margin: 30px auto 10px auto !important;
+    text-align: center;
+}
+
+table.t-employeelist tr:hover {
+    background-color: #FFF2CC;
+    cursor: pointer;
+}
+
+table.t-employeelist .selected {
+    background-color: #FFCF8B !important;
+}
+
+table.t-employeelist tr {
+    text-align: left;
+}
+
+.employee-form {
+    margin-bottom: 10px;
+}
+
+.header-form {
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.t-employeelist-header {
+    width: 25%;
+    height: 65px;
+}
+
+.filter-hidden {
+    display: none;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+}
+
+.fiter-input {
+    width: 132px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.display-name {
+    font-size: 15px;
+    display: flex;
+}
+
+.sort-display-name {
+    font-weight: bold;
+}
+
+.filter-display-name {
+    font-weight: bold;
+    display: flex;
+}
+
+t-employeelist-header.header {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.icon-filter {
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+.icon-table {
+    margin-left: 3px;
+}
+
+#btn-close-employee {
+    height: 37px;
+    margin-right: 10px;
+}
+
+table.level-skill-map-table td.red-line {
+    border-top: 3px solid #d32f2f;
+    border-left: 3px solid #d32f2f;
+}
+
+    table.level-skill-map-table td.red-line:first-child {
+        border-left: none;
+    }
+
+.red-bg {
+    background-color: #d32f2f !important;
+}
+
+.white-bg {
+    background-color: white !important;
+}
+
+.gray-bg {
+    background-color: #d8d8d8 !important;
+}
+
+.black-text {
+    color: #333333 !important;
+}
+
+.white-text {
+    color: white !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+    .text-center > .form-item {
+        width: auto;
+        margin: auto;
+        justify-content: center;
+    }
+
+        .text-center > .form-item > .half {
+            width: auto;
+        }
+
+            .text-center > .form-item > .half .form-item_answer {
+                width: auto;
+                justify-content: center;
+            }
+
+                .text-center > .form-item > .half .form-item_answer select {
+                    margin: auto;
+                }
+
+.filter-box-search {
+    position: relative;
+    width: 220px;
+}
+
+    .filter-box-search > i {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        cursor: pointer;
+    }
+
+.hidden-filter {
+    position: absolute;
+    top: 15px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2), 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+.bl-none{
+    border-left: none !important;
+}
+
+table.red-table thead tr:not(:first-child) th {
+    border-left: none;
+}
+
+table.red-table th{
+    white-space: normal;
+}

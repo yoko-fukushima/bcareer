@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C39A6475-96D2-4512-BCDA-F6A9878CCC70}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>RemindDeadlineBatch</RootNamespace>
+    <AssemblyName>RemindDeadlineBatch</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Console</MyType>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>RemindDeadlineBatch.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>RemindDeadlineBatch.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="G.vb" />
+    <Compile Include="Models\AnswerNo1Sheet.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AnswerSheet.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AspNetRole.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AspNetUser.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AspNetUserClaim.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AspNetUserLogin.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AspNetUserRole.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\BCareer.Context.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCareer.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\BCareer.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCareer.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\BCareer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CareerPathDeadline.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CareerPathDisplayOrder.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\C__MigrationHistory.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SettingPaymentNotice.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SettingPlan.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SettingSheetQuestion.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SheetEvaluationManagement.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SheetMaster.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapBasicSetting.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapBasicSettingDetail.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapBasicSettingExpansion.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapEvaluate.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapEvaluateDetail.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapEvaluationCriteria.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapEvaluationCriteriaDetail.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapMajorCategory.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapMiddleCategory.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapPreference.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapSettingPermissionViewEvaluate.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapSettingTheAssessee.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapSkill.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\SkillMapSmallCategory.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\TaskManagement.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\お知らせ管理.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\キャリアパス.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\キャリアパスステージ.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\キャリアパスステージコンピテンシー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\キャリアパスステージ会計.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\キャリアパスボーナス計算.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\グレードコアバリュー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\グレードコンピテンシー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\グレード目標上期.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\グレード目標下期.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー360評価者.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー最終評価詳細.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー目標.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー目標詳細.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー評価.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コアバリュー評価詳細.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コンピテンシー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コンピテンシー会社.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コンピテンシー目標評価.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\コンピテンシー目標評価管理.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\メール登録管理.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会社.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会社役職.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会社部署.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計シミュレーション.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計シミュレーションステージ.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計固定手当.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計給与.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計給与ステージ.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計賞与.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計賞与ステージ.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計賞与ステージ係数.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\会計連動手当.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\住所.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\年度総合評価.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\年度評価個人設定.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\年度評価個人進捗.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\目標評価.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\目標評価管理.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\目標評価達成基準.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレードコアバリュー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレードコンピテンシー.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレードコンピテンシートータル.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレード目標上期.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレード目標下期.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレード総合.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\評価グレード総合ステージ.vb">
+      <DependentUpon>BCareer.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RemindDeadlineBatch.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="log4net.config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <EntityDeploy Include="Models\BCareer.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>BCareer.Designer.vb</LastGenOutput>
+    </EntityDeploy>
+    <None Include="Models\BCareer.edmx.diagram">
+      <DependentUpon>BCareer.edmx</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Models\BCareer.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BCareer.edmx</DependentUpon>
+      <LastGenOutput>BCareer.Context.vb</LastGenOutput>
+    </Content>
+    <Content Include="Models\BCareer.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BCareer.edmx</DependentUpon>
+      <LastGenOutput>BCareer.vb</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

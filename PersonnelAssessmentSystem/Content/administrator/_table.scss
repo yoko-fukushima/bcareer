@@ -1,0 +1,236 @@
+// 共通テーブル設定
+
+
+.t-greycell {
+	background-color: $bgrey-light;
+}
+.t-bluecell {
+	background-color: $light-blue;
+}
+.t-beigecell {
+	background-color: $beige;
+}
+.t-redcell {
+	background-color: $bRed;
+}
+.t-yellowcell {
+	background-color: $bgyellow;
+}
+
+.t-midashi {
+	text-align: center;
+	font-weight: bold;
+	vertical-align: middle;
+	span {
+		font-weight: normal;
+		font-size: $t-small;
+		line-height: 120%;
+	}
+}
+
+// 一般のテーブル設定
+table {
+	width: 100%;
+	font-size: $t-normal;
+	tr {
+		th {
+			padding: 10px 5px;
+			line-height: 150%;
+			vertical-align:middle;
+		}
+		td {
+			padding: 10px 10px;
+			line-height: 150%;
+			vertical-align:middle;
+		}
+	}
+}
+
+
+// テーブルサイズ共通
+.l-xslimtable-wrapp {
+	width: 100%;
+	max-width: $conWidth-xslim;
+	margin: 0 auto;
+	margin-bottom: 40px;
+}
+.l-slimtable-wrapp {
+	width: 100%;
+	max-width: $conWidth-slim;
+	margin: 0 auto;
+	margin-bottom: 40px;
+	&.pad {
+    	padding: 100px 0 60px 0;
+	}
+}
+.l-middle-wrapp {
+	width: 100%;
+	max-width: $conWidth-middle;
+	margin: 0 auto;
+	margin-bottom: 40px;
+}
+.l-largetable-wrapp {
+	width: 100%;
+	max-width: $conWidth-wide;
+	margin: 0 auto;
+	margin-bottom: 40px;
+}
+.l-xlargetable-wrapp {
+	width: 100%;
+	max-width: $conWidth-xwide;
+	margin: 0 auto;
+	margin-bottom: 40px;
+}
+
+
+.form-control {
+	// width: 100%;
+	display: block;
+    height: auto;
+    // min-height: 50px;
+    padding: 8px 12px;
+    margin-right: 10px;
+    font-size: 14px;
+    line-height: 1.428571429;
+    color: #555;
+    vertical-align: middle;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    -webkit-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+    &.zipcode {
+    	width: 6em;
+    }
+    &.w100 {
+    	width: 100%;
+    }
+    &.quater {
+		width: 25%;
+	}
+}
+
+// 会社設定フォーム 共通フォーム
+.l-midashi {
+	width: 80%;
+	font-size: $t-midlarge;
+	text-align: center;
+	font-weight: bold;
+	padding: 10px 0;
+	margin: 20px auto 50px auto;
+	background-color: $bblack;
+	color: #fff;
+	&.wide {
+		width: 100%;
+	}
+}
+.form-item {
+	display: flex;
+	align-items: center;
+	width: 80%;
+	margin: 0 auto;
+	margin-bottom: 15px;
+	.form-item_validation_wrapper {
+		width: 80%;
+		&.half {
+			width: 50%;
+		}
+	}
+	.form-item_ttl {
+		width: 20%;
+		font-weight: bold;
+		text-align: right;
+		padding-right: 15px;
+		&.half {
+			width: 37%;
+		}
+	}
+	.form-item_answer {
+		width: 80%;
+		text-align: left;
+		padding-left: 15px;
+		display: flex;
+		align-items: center;
+		&.half {
+			width: 50%;
+		}
+	}
+	.form-item_answer_vertical {
+		width: 80%;
+		text-align: left;
+		padding-left: 15px;
+		&.half {
+			width: 50%;
+		}
+	}
+	.form-item_validation {
+		padding-left: 15px;
+	}
+}
+.btn {
+    display: inline-block;
+    padding: 4px 12px;
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.428571429;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: #555;
+    color: #fff;
+    &:hover {
+    	background-color: #fff;
+    	color: #555;
+    }
+}
+.fa.fa-search {
+	margin-right: 5px;
+}
+.form-item_area {
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	margin: 40px 0 60px 0;
+	.n1 {
+		margin-right: 2em;
+		display: inline;
+	}
+	.n2 {
+		display: inline;
+		a {
+			text-decoration:underline;
+			color: $bblack;
+			&:hover {
+				text-decoration: none;
+				color: $bRed;
+			}
+		}
+	}
+}
+
+.t-stage-detail-setting table tr td {
+	padding: 10px 7px;
+	line-height: 100%;
+	vertical-align: middle;
+}
+
+table.t-basicSetting tr td {
+	padding: 10px 10px;
+	line-height: 100%;
+	vertical-align: middle;
+}
+

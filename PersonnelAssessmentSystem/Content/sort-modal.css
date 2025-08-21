@@ -1,0 +1,28 @@
+﻿.mr-sort-item {
+    margin-right: 10px;
+}
+
+#sortPopup, #sortPopupInPopup {
+    display: none;
+    position: absolute;
+    top: 30px;
+    transform: translateX(-50%);
+    z-index: 1050;
+    background: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 260px;
+}
+
+.cancel-sort, .cancel-sort-popup {
+    padding: 5px;
+    border-radius: 8px;
+    margin-left: 18px;
+}
+
+.submit-sort,submit-sort-popup {
+    padding: 5px;
+    border-radius: 8px;
+    margin-left: 18px;
+}

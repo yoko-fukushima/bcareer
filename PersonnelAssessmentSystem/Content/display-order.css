@@ -1,0 +1,38 @@
+﻿.competency-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.t-vertical {
+    width: 50px;
+    background-color: #5eb7c9;
+    color: white;
+    writing-mode: vertical-rl;
+    text-align: center;
+    vertical-align: middle;
+    padding: 5px;
+}
+
+.competency-table td {
+    border: 2px solid #ddd;
+    background-color: #f8fdfd;
+    vertical-align: top;
+    padding: 0px !important;
+}
+
+.competency-item {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 15px;
+}
+
+.empty-item::before {
+    content: "――――――――";
+    color: #ccc;
+    display: block;
+    text-align: center;
+}
+
+.horizontal_scroll .l-crpath-table table tbody tr td.border0 {
+    border-right: 0 !important;
+}

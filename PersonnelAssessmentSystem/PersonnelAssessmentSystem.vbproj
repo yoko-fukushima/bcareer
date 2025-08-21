@@ -1,0 +1,1356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{05587177-0480-4966-90D0-B11009ABD9A7}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>PersonnelAssessmentSystem</RootNamespace>
+    <AssemblyName>PersonnelAssessmentSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.5.1</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <TargetFrameworkProfile />
+    <TypeScriptToolsVersion>1.0</TypeScriptToolsVersion>
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <WebGreaseLibPath>..\packages\WebGrease.1.5.2\lib</WebGreaseLibPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PersonnelAssessmentSystem.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PersonnelAssessmentSystem.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Antlr3.Runtime, Version=3.4.1.9004, Culture=neutral, PublicKeyToken=eb42632606e9261f, processorArchitecture=MSIL">
+      <HintPath>..\packages\Antlr.3.4.1.9004\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="DotNetZip, Version=1.13.8.0, Culture=neutral, PublicKeyToken=6583c7c814667745, processorArchitecture=MSIL">
+      <HintPath>..\packages\DotNetZip.1.13.8\lib\net40\DotNetZip.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.1, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.1\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Core, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Core.2.2.4\lib\net45\Microsoft.AspNet.Identity.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.EntityFramework, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.EntityFramework.2.2.3\lib\net45\Microsoft.AspNet.Identity.EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Owin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Owin.2.2.4\lib\net45\Microsoft.AspNet.Identity.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.4.2.0\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Host.SystemWeb.4.2.0\lib\net45\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.4.2.0\lib\net45\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Cookies, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.Cookies.4.2.0\lib\net45\Microsoft.Owin.Security.Cookies.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Facebook, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.Facebook.4.2.0\lib\net45\Microsoft.Owin.Security.Facebook.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Google, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.Google.4.2.0\lib\net45\Microsoft.Owin.Security.Google.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.MicrosoftAccount, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.MicrosoftAccount.4.2.0\lib\net45\Microsoft.Owin.Security.MicrosoftAccount.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.OAuth, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.OAuth.4.2.0\lib\net45\Microsoft.Owin.Security.OAuth.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Twitter, Version=4.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.Twitter.4.2.0\lib\net45\Microsoft.Owin.Security.Twitter.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.10.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.3\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.3\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease, Version=1.5.2.14234, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebGrease.1.5.2\lib\WebGrease.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.Mvc" />
+    <Import Include="System.Web.Mvc.Ajax" />
+    <Import Include="System.Web.Mvc.Html" />
+    <Import Include="System.Web.Routing" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_GlobalResources\Messages.designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Messages.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Start\BundleConfig.vb" />
+    <Compile Include="App_Start\FilterConfig.vb" />
+    <Compile Include="App_Start\IdentityConfig.vb" />
+    <Compile Include="App_Start\RouteConfig.vb" />
+    <Compile Include="App_Start\Startup.Auth.vb" />
+    <Compile Include="Common\CustomAuthorizeAttribute1On1.vb" />
+    <Compile Include="Common\Enums.vb" />
+    <Compile Include="Common\G.vb" />
+    <Compile Include="Common\DateUtil.vb" />
+    <Compile Include="Common\MailUtil.vb" />
+    <Compile Include="Common\CustomAuthorizeAttribute.vb" />
+    <Compile Include="Common\StatusUtil.vb" />
+    <Compile Include="Common\PolicyUtil.vb" />
+    <Compile Include="Common\CalcUtil.vb" />
+    <Compile Include="Common\SQLUtil.vb" />
+    <Compile Include="Common\PdfUtil.vb" />
+    <Compile Include="Common\BreadCrumbUtil.vb" />
+    <Compile Include="Common\FormatUtil.vb" />
+    <Compile Include="Common\StringUtil.vb" />
+    <Compile Include="Common\UpdateUtil.vb" />
+    <Compile Include="Common\Message.vb" />
+    <Compile Include="Common\MessageValidation.vb" />
+    <Compile Include="Controllers\AssessmentResultController.vb" />
+    <Compile Include="Controllers\ContactController.vb" />
+    <Compile Include="Controllers\CoreValueController.vb" />
+    <Compile Include="Controllers\EvaluateSkillMapController.vb" />
+    <Compile Include="Controllers\Evaluation1on1Controller.vb" />
+    <Compile Include="Controllers\EmployeeProfileController.vb" />
+    <Compile Include="Controllers\HistoryController.vb" />
+    <Compile Include="Controllers\NotificationController.vb" />
+    <Compile Include="Controllers\IntegratedAssessmentController.vb" />
+    <Compile Include="Controllers\PersonalProgressController.vb" />
+    <Compile Include="Controllers\ReviewerController.vb" />
+    <Compile Include="Controllers\CompetencyController.vb" />
+    <Compile Include="Controllers\SettingSkillMapController.vb" />
+    <Compile Include="Controllers\TargetController.vb" />
+    <Compile Include="Controllers\AssessmentController.vb" />
+    <Compile Include="Controllers\CareerPathController.vb" />
+    <Compile Include="Controllers\CareerPathEvaluationController.vb" />
+    <Compile Include="Controllers\CareerPathStageController.vb" />
+    <Compile Include="Controllers\CorpCoreValueController.vb" />
+    <Compile Include="Controllers\CorpCompetencyController.vb" />
+    <Compile Include="Controllers\CorpRoleController.vb" />
+    <Compile Include="Controllers\EmployeeController.vb" />
+    <Compile Include="Controllers\HomeController.vb" />
+    <Compile Include="Controllers\MasterController.vb" />
+    <Compile Include="Controllers\AccountController.vb" />
+    <Compile Include="Controllers\PaymentController.vb" />
+    <Compile Include="Controllers\ZipCodeController.vb" />
+    <Compile Include="CustomValidations\CustomRangeAttributeAdapter.vb" />
+    <Compile Include="CustomValidations\CustomStringLengthAttributeAdapter.vb" />
+    <Compile Include="CustomValidations\CustomRequiredAttributeAdapter.vb" />
+    <Compile Include="Extensions\DictionaryExtensions.vb" />
+    <Compile Include="Extensions\ErrorPageException.vb" />
+    <Compile Include="Extensions\SaveGetRequestAttribute.vb" />
+    <Compile Include="Extensions\FileUploadAttribute.vb" />
+    <Compile Include="Extensions\ErrorLogAttribute.vb" />
+    <Compile Include="Extensions\StringLengthBytesAttribute.vb" />
+    <Compile Include="Extensions\IdentityExtension.vb" />
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalSuppressions.vb" />
+    <Compile Include="Helpers\ExtensionModel.vb" />
+    <Compile Include="Helpers\MyFormHelper.vb" />
+    <Compile Include="Libs\AssessmentLib.vb" />
+    <Compile Include="Libs\CoreValueLib.vb" />
+    <Compile Include="Libs\CompetencyLib.vb" />
+    <Compile Include="Libs\TargetLib.vb" />
+    <Compile Include="Libs\PaymentLib.vb" />
+    <Compile Include="Migrations\202301291033043_init.designer.vb">
+      <DependentUpon>202301291033043_init.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202301291033043_init.vb" />
+    <Compile Include="Migrations\202302221640275_change-bonus-payment-month-decimal.designer.vb">
+      <DependentUpon>202302221640275_change-bonus-payment-month-decimal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302221640275_change-bonus-payment-month-decimal.vb" />
+    <Compile Include="Migrations\202303110222044_add-final-corevalue-evaluation.designer.vb">
+      <DependentUpon>202303110222044_add-final-corevalue-evaluation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303110222044_add-final-corevalue-evaluation.vb" />
+    <Compile Include="Migrations\202303301434287_fix-corevalue-fixed-evaluation.designer.vb">
+      <DependentUpon>202303301434287_fix-corevalue-fixed-evaluation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303301434287_fix-corevalue-fixed-evaluation.vb" />
+    <Compile Include="Migrations\202306240916149_add_explain_to_evaluation_grade_tables.designer.vb">
+      <DependentUpon>202306240916149_add_explain_to_evaluation_grade_tables.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202306240916149_add_explain_to_evaluation_grade_tables.vb" />
+    <Compile Include="Migrations\202306251059046_add-ajusted-salary.designer.vb">
+      <DependentUpon>202306251059046_add-ajusted-salary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202306251059046_add-ajusted-salary.vb" />
+    <Compile Include="Migrations\202307291442189_add-ajusted-bonus.designer.vb">
+      <DependentUpon>202307291442189_add-ajusted-bonus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202307291442189_add-ajusted-bonus.vb" />
+    <Compile Include="Migrations\202308290649247_add-company-note.designer.vb">
+      <DependentUpon>202308290649247_add-company-note.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202308290649247_add-company-note.vb" />
+    <Compile Include="Migrations\202311300232125_add_rank_to_companies_table.designer.vb">
+      <DependentUpon>202311300232125_add_rank_to_companies_table.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202311300232125_add_rank_to_companies_table.vb" />
+    <Compile Include="Migrations\202312160917116_add_second_allowance.designer.vb">
+      <DependentUpon>202312160917116_add_second_allowance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202312160917116_add_second_allowance.vb" />
+    <Compile Include="Migrations\202312260258237_change_mbosheet_charactercount_expand.designer.vb">
+      <DependentUpon>202312260258237_change_mbosheet_charactercount_expand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202312260258237_change_mbosheet_charactercount_expand.vb" />
+    <Compile Include="Migrations\202402280721547_Allowance_Int_To_Decimal.designer.vb">
+      <DependentUpon>202402280721547_Allowance_Int_To_Decimal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202402280721547_Allowance_Int_To_Decimal.vb" />
+    <Compile Include="Migrations\202409190115115_Grades7to9.designer.vb">
+      <DependentUpon>202409190115115_Grades7to9.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202409190115115_Grades7to9.vb" />
+    <Compile Include="Migrations\202411070922464_Increase_Post_FieldLength.Designer.vb">
+      <DependentUpon>202411070922464_Increase_Post_FieldLength.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202411070922464_Increase_Post_FieldLength.vb" />
+    <Compile Include="Migrations\202504020411338_new_feature.Designer.vb">
+      <DependentUpon>202504020411338_new_feature.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202504020411338_new_feature.vb" />
+    <Compile Include="Migrations\Configuration.vb" />
+    <Compile Include="Models\ApplicationDbContext.vb" />
+    <Compile Include="Models\DbModel\core\SettingPaymentNotice.vb" />
+    <Compile Include="Models\DbModel\core\AnswerNo1Sheet.vb" />
+    <Compile Include="Models\DbModel\core\AnswerSheet.vb" />
+    <Compile Include="Models\DbModel\core\CareerPathDisplayOrder.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapEvaluateDetail.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapEvaluate.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapBasicSetting.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapBasicSettingDetail.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapBasicSettingExpansion.vb" />
+    <Compile Include="Models\DbModel\core\SettingPlan.vb" />
+    <Compile Include="Models\DbModel\core\SheetEvaluationManagement.vb" />
+    <Compile Include="Models\DbModel\core\SheetMaster.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapEvaluationCriteriaDetail.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapEvaluationCriteria.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapSettingPermissionViewEvaluate.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapPreferences.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapSkill.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapSmallCategory.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapMiddleCategory.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapMajorCategory.vb" />
+    <Compile Include="Models\DbModel\core\TaskManagement.vb" />
+    <Compile Include="Models\DbModel\core\SettingSheetQuestion.vb" />
+    <Compile Include="Models\DbModel\core\CareerPathDeadline.vb" />
+    <Compile Include="Models\DbModel\core\お知らせ管理.vb" />
+    <Compile Include="Models\DbModel\core\キャリアパスステージ.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー360度評価者.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー最終評価詳細.vb" />
+    <Compile Include="Models\DbModel\core\キャリアパスボーナス計算.vb" />
+    <Compile Include="Models\DbModel\core\年度総合評価.vb" />
+    <Compile Include="Models\DbModel\core\SkillMapSettingTheAssessee.vb" />
+    <Compile Include="Models\DbModel\core\評価グレード総合.vb" />
+    <Compile Include="Models\DbModel\core\グレードコアバリュー.vb" />
+    <Compile Include="Models\DbModel\core\グレードコンピテンシー.vb" />
+    <Compile Include="Models\DbModel\core\グレード目標下期.vb" />
+    <Compile Include="Models\DbModel\core\グレード目標上期.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー目標詳細.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー目標.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー評価詳細.vb" />
+    <Compile Include="Models\DbModel\core\コアバリュー評価.vb" />
+    <Compile Include="Models\DbModel\core\コンピテンシー目標評価.vb" />
+    <Compile Include="Models\DbModel\core\会計給与ステージ.vb" />
+    <Compile Include="Models\DbModel\core\会計シミュレーションステージ.vb" />
+    <Compile Include="Models\DbModel\core\会計シミュレーション.vb" />
+    <Compile Include="Models\DbModel\core\コンピテンシー.vb" />
+    <Compile Include="Models\DbModel\core\コンピテンシー目標評価管理.vb" />
+    <Compile Include="Models\DbModel\core\メール登録管理.vb" />
+    <Compile Include="Models\DbModel\core\キャリアパスステージ会計.vb" />
+    <Compile Include="Models\DbModel\core\コンピテンシー会社.vb" />
+    <Compile Include="Models\DbModel\core\キャリアパス.vb" />
+    <Compile Include="Models\DbModel\core\キャリアパスステージコンピテンシー.vb" />
+    <Compile Include="Models\DbModel\core\会社.vb" />
+    <Compile Include="Models\DbModel\core\評価グレードコアバリュー.vb" />
+    <Compile Include="Models\DbModel\core\評価グレードコンピテンシートータル.vb" />
+    <Compile Include="Models\DbModel\core\評価グレードコンピテンシー.vb" />
+    <Compile Include="Models\DbModel\core\評価グレード目標下期.vb" />
+    <Compile Include="Models\DbModel\core\評価グレード目標上期.vb" />
+    <Compile Include="Models\DbModel\core\評価グレード総合ステージ.vb" />
+    <Compile Include="Models\DbModel\core\会計賞与ステージ係数.vb" />
+    <Compile Include="Models\DbModel\core\住所.vb" />
+    <Compile Include="Models\DbModel\core\会計固定手当.vb" />
+    <Compile Include="Models\DbModel\core\年度評価個人設定.vb" />
+    <Compile Include="Models\DbModel\core\年度評価個人進捗.vb" />
+    <Compile Include="Models\DbModel\core\会社役職.vb" />
+    <Compile Include="Models\DbModel\core\目標評価.vb" />
+    <Compile Include="Models\DbModel\core\目標評価達成基準.vb" />
+    <Compile Include="Models\DbModel\core\目標評価管理.vb" />
+    <Compile Include="Models\DbModel\core\会計給与.vb" />
+    <Compile Include="Models\DbModel\core\会計賞与.vb" />
+    <Compile Include="Models\DbModel\core\会計賞与ステージ.vb" />
+    <Compile Include="Models\DbModel\core\会計連動手当.vb" />
+    <Compile Include="Models\DbModel\core\会社部署.vb" />
+    <Compile Include="Models\DbModel\IdentityModels.vb" />
+    <Compile Include="Models\StoredProcedure\PRC_COMPETENCY_MODIFIED.vb" />
+    <Compile Include="Models\ViewModel\Evaluation1on1\SheetEvaluationManagementViewModel.vb" />
+    <Compile Include="Models\ViewModel\AnswerNo1SheetViewModel.vb" />
+    <Compile Include="Models\ViewModel\AnswerSheetViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentProgressViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentProgressesViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentEmployeesViewModel.vb" />
+    <Compile Include="Models\ViewModel\Evaluation1on1\TaskManagementViewModel.vb" />
+    <Compile Include="Models\ViewModel\GeneralCareerPathViewModel.vb" />
+    <Compile Include="Models\ViewModel\Home1on1ViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\EvaluateSkillMapViewModel.vb" />
+    <Compile Include="Models\ViewModel\SettingPlanViewModel.vb" />
+    <Compile Include="Models\ViewModel\SettingSheetQuestionViewModel.vb" />
+    <Compile Include="Models\ViewModel\SheetMasterViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\EvaluationCriteriaViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\ListSkillMapViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\PermissionViewEvaluateViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\SettingSkillMapDetailViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\SettingAssesseeViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\SettingSkillMapBasicOverviewViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\SkillBasicSettingStageNameViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\SkillBasicSettingViewModel.vb" />
+    <Compile Include="Models\ViewModel\SkillMap\StageDetailSettingViewModel.vb" />
+    <Compile Include="Models\ViewModel\UserViewModel.vb" />
+    <Compile Include="Models\ViewModel\CareerPathEvaluationViewModel.vb" />
+    <Compile Include="Models\ViewModel\CareerPathStageViewModel.vb" />
+    <Compile Include="Models\ViewModel\CareerPathDetailViewModel.vb" />
+    <Compile Include="Models\ViewModel\CareerPathViewModel.vb" />
+    <Compile Include="Models\ViewModel\CoreValue\CoreValueGoalViewModel.vb" />
+    <Compile Include="Models\ViewModel\CoreValue\CoreValueEvaluatorViewModel.vb" />
+    <Compile Include="Models\ViewModel\EmployeeCurrentAssessmentViewModel.vb" />
+    <Compile Include="Models\ViewModel\GradeViewModel.vb" />
+    <Compile Include="Models\ViewModel\EvaluationGradeViewModel.vb" />
+    <Compile Include="Models\ViewModel\CorpCompetenciesViewModel.vb" />
+    <Compile Include="Models\ViewModel\HistoryViewModel.vb" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\skill-map-evaluate_modal.css" />
+    <Content Include="img\svg\スキルマップアイコン.svg" />
+    <Content Include="Scripts\page\skill-map\evaluate.js" />
+    <Content Include="Scripts\page\skill-map\skill-map-evaluate-modal.js" />
+    <Compile Include="Services\Assesments\CompetencyService.vb" />
+    <Compile Include="Services\Assesments\CompetencyStatusModel.vb" />
+    <Compile Include="Services\AssessmentImportCSVService.vb" />
+    <Compile Include="Services\SkillMapImportCSVService.vb" />
+    <Compile Include="Services\Evaluation1on1Service.vb" />
+    <Compile Include="Services\SkillMapService.vb" />
+    <Compile Include="Services\Evaluation1on1\ToDoService.vb" />
+    <Compile Include="Services\IntegratedAssessmentNotificationService.vb" />
+    <Compile Include="Services\Assesments\TargetStatusModel.vb" />
+    <Compile Include="Services\Assesments\TargetService.vb" />
+    <Compile Include="Services\Assesments\CoreValueService.vb" />
+    <Compile Include="Services\AssessmentResult.vb" />
+    <Compile Include="Services\ContactService.vb" />
+    <Compile Include="Services\HistoryService.vb" />
+    <Compile Include="Services\IntegratedAssessmentService.vb" />
+    <Compile Include="Services\Assesments\CompetencyNotificationService.vb" />
+    <Compile Include="Services\Assesments\CoreValueNotificationService.vb" />
+    <Compile Include="Services\Assesments\TargetNotificationService.vb" />
+    <Compile Include="Services\ReviewStatusModel.vb" />
+    <Compile Include="Services\ReviewerService.vb" />
+    <Compile Include="Services\CareerPathEvaluationService.vb" />
+    <Compile Include="Services\NotificationService.vb" />
+    <Compile Include="Services\CareerPathStageService.vb" />
+    <Compile Include="Services\HomeService.vb" />
+    <Compile Include="Services\EmployeeExportCSVService.vb" />
+    <Compile Include="Services\EmployeeImportCSVService.vb" />
+    <Compile Include="Services\EmployeeService.vb" />
+    <Compile Include="Services\CorpPositionService.vb" />
+    <Compile Include="Services\CorpSectionService.vb" />
+    <Compile Include="Services\EvaluationGradeService.vb" />
+    <Compile Include="Services\Payments\PaymentService.vb" />
+    <Compile Include="Services\Payments\PaymentBonusService.vb" />
+    <Compile Include="Services\Payments\PaymentDynamicAllowanceService.vb" />
+    <Compile Include="Services\Payments\PaymentStaticAllowanceService.vb" />
+    <Compile Include="Services\Payments\PaymentSalaryService.vb" />
+    <Compile Include="Services\GradeService.vb" />
+    <Compile Include="Services\CoreValueGoalService.vb" />
+    <Compile Include="Services\CareerPathService.vb" />
+    <Compile Include="Services\CorpCompetencyService.vb" />
+    <Compile Include="Services\AssessmentService.vb" />
+    <Compile Include="Services\Payments\PaymentSimulationService.vb" />
+    <Compile Include="Services\MasterCompetencyService.vb" />
+    <Compile Include="Services\CorpService.vb" />
+    <Compile Include="Services\Evaluation1on1\ListSheetService.vb" />
+    <Compile Include="Services\UserService.vb" />
+    <Compile Include="Services\ChargingPlanService.vb" />
+    <Compile Include="Sql\Assesments\CoreValueSQL.vb" />
+    <Compile Include="Sql\Assesments\CompetencySQL.vb" />
+    <Compile Include="Sql\Assesments\TargetSQL.vb" />
+    <Compile Include="Sql\Evaluation1on1\ListSheetSQL.vb" />
+    <Compile Include="Sql\Evaluation1on1SQL.vb" />
+    <Compile Include="Sql\SkillMapSQL.vb" />
+    <Compile Include="Sql\Evaluation1on1\ToDoSQL.vb" />
+    <Compile Include="Sql\HistorySQL.vb" />
+    <Compile Include="Sql\AssessmentSQL.vb" />
+    <Compile Include="Sql\AssessmentProgressSQL.vb" />
+    <Compile Include="Sql\AssessmentEmployeeSQL.vb" />
+    <Compile Include="Sql\CareerPathEvaluationSQL.vb" />
+    <Compile Include="Sql\IntegratedAssessmentQuerySQL.vb" />
+    <Compile Include="Sql\IntegratedAssessmentSQL.vb" />
+    <Compile Include="Sql\RemandSQL.vb" />
+    <Compile Include="Sql\NotificationSQL.vb" />
+    <Compile Include="Sql\CareerPathStageSQL.vb" />
+    <Compile Include="Sql\CoreValueGoalSQL.vb" />
+    <Compile Include="Sql\CorpPositionSQL.vb" />
+    <Compile Include="Sql\CorpSectionSQL.vb" />
+    <Compile Include="Sql\Payments\PaymentBonusSQL.vb" />
+    <Compile Include="Sql\Payments\PaymentDynamicAllowanceSQL.vb" />
+    <Compile Include="Sql\Payments\PaymentSQL.vb" />
+    <Compile Include="Sql\Payments\PaymentStaticAllowanceSQL.vb" />
+    <Compile Include="Sql\Payments\PaymentSalarySQL.vb" />
+    <Compile Include="Sql\EmployeeSQL.vb" />
+    <Compile Include="Sql\EvaluationGradeTotalSQL.vb" />
+    <Compile Include="Sql\EvaluationGradeSQL.vb" />
+    <Compile Include="Sql\GradeSQL.vb" />
+    <Compile Include="Sql\CorpSQL.vb" />
+    <Compile Include="Sql\CoreValueEvaluationSQL.vb" />
+    <Compile Include="Sql\CorpCompetencySQL.vb" />
+    <Compile Include="Sql\Payments\PaymentSimulationSQL.vb" />
+    <Compile Include="Sql\MasterCompetencySQL.vb" />
+    <Compile Include="Sql\SettingSheetQuestionSQL.vb" />
+    <Compile Include="Sql\UserSQL.vb" />
+    <Compile Include="Sql\CareerPathSQL.vb" />
+    <Compile Include="Sql\ZipCodeSQL.vb" />
+    <Compile Include="Models\ViewModel\Account\PlanViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\ForgotViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\RegistEmailAuthCodeViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\RegistEmployeeViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\RegistCompanyViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\ResetPasswordViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\LoginViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\ForgotPasswordViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\RegistAdminViewModel.vb" />
+    <Compile Include="Models\ViewModel\Account\RegistEmailViewModel.vb" />
+    <Compile Include="Models\ViewModel\BreadCrumbViewModel.vb" />
+    <Compile Include="Models\ViewModel\CareerPathTableViewModel.vb" />
+    <Compile Include="Models\ViewModel\ContactViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentEmployeeCoreValueViewModel.vb" />
+    <Compile Include="Models\ViewModel\EvaluationResult\EvaluationResultSalaryPDFViewModel.vb" />
+    <Compile Include="Models\ViewModel\EmployeeImportProfileViewModel.vb" />
+    <Compile Include="Models\ViewModel\EmployeeViewModel.vb" />
+    <Compile Include="Models\ViewModel\PastEvaluationViewModel.vb" />
+    <Compile Include="Models\ViewModel\HomeViewModel.vb" />
+    <Compile Include="Models\ViewModel\CompetenciesViewModel.vb" />
+    <Compile Include="Models\ViewModel\CompaniesViewModel.vb" />
+    <Compile Include="Models\ViewModel\NotificatonViewModel.vb" />
+    <Compile Include="Models\ViewModel\RemandViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\PaymentSimulationViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\PaymentSheetViewModel.vb" />
+    <Compile Include="Models\ViewModel\PersonalProgressViewModel.vb" />
+    <Compile Include="Models\ViewModel\IntegratedAssessmentViewModel.vb" />
+    <Compile Include="Models\ViewModel\ReviewerViewModel.vb" />
+    <Compile Include="Models\ViewModel\Assesments\TargetViewModel.vb" />
+    <Compile Include="Models\ViewModel\Assesments\CompetencyViewModel.vb" />
+    <Compile Include="Models\ViewModel\CoreValue\CoreValueTotalViewModel.vb" />
+    <Compile Include="Models\ViewModel\Assesments\CoreValueEvaluationViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentEmployeeViewModel.vb" />
+    <Compile Include="Models\ViewModel\AssessmentViewModel.vb" />
+    <Compile Include="Models\ViewModel\CorpPositionViewModel.vb" />
+    <Compile Include="Models\ViewModel\CorpSectionViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\BonusViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\DynamicAllowanceViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\StaticAllowanceViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\SalaryViewModel.vb" />
+    <Compile Include="Models\ViewModel\Payment\PaymentViewModel.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Startup.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\img\employees\noimage.png" />
+    <Content Include="App_GlobalResources\Messages.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>Messages.designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <EmbeddedResource Include="Migrations\202301291033043_init.resx">
+      <DependentUpon>202301291033043_init.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302221640275_change-bonus-payment-month-decimal.resx">
+      <DependentUpon>202302221640275_change-bonus-payment-month-decimal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303110222044_add-final-corevalue-evaluation.resx">
+      <DependentUpon>202303110222044_add-final-corevalue-evaluation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303301434287_fix-corevalue-fixed-evaluation.resx">
+      <DependentUpon>202303301434287_fix-corevalue-fixed-evaluation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202306240916149_add_explain_to_evaluation_grade_tables.resx">
+      <DependentUpon>202306240916149_add_explain_to_evaluation_grade_tables.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202306251059046_add-ajusted-salary.resx">
+      <DependentUpon>202306251059046_add-ajusted-salary.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202307291442189_add-ajusted-bonus.resx">
+      <DependentUpon>202307291442189_add-ajusted-bonus.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202308290649247_add-company-note.resx">
+      <DependentUpon>202308290649247_add-company-note.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202311300232125_add_rank_to_companies_table.resx">
+      <DependentUpon>202311300232125_add_rank_to_companies_table.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202312160917116_add_second_allowance.resx">
+      <DependentUpon>202312160917116_add_second_allowance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202312260258237_change_mbosheet_charactercount_expand.resx">
+      <DependentUpon>202312260258237_change_mbosheet_charactercount_expand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202402280721547_Allowance_Int_To_Decimal.resx">
+      <DependentUpon>202402280721547_Allowance_Int_To_Decimal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202409190115115_Grades7to9.resx">
+      <DependentUpon>202409190115115_Grades7to9.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202411070922464_Increase_Post_FieldLength.resx">
+      <DependentUpon>202411070922464_Increase_Post_FieldLength.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202504020411338_new_feature.resx">
+      <DependentUpon>202504020411338_new_feature.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\administrator\style.css" />
+    <Content Include="Content\administrator\style.min.css" />
+    <Content Include="Content\basic-setting-overview.css" />
+    <Content Include="Content\all-assessment.css" />
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\common-header-1on1.css" />
+    <Content Include="Content\common\autoFadeOutAlert.css" />
+    <Content Include="Content\common\form.css" />
+    <Content Include="Content\dashboard1on1.css" />
+    <Content Include="Content\basic-setting-skillmap.css" />
+    <Content Include="Content\permission-employee.css" />
+    <Content Include="Content\period.css" />
+    <Content Include="Content\permission-view-evaluate.css" />
+    <Content Include="Content\popup-evaluation1on1.css" />
+    <Content Include="Content\implement-history.css" />
+    <Content Include="Content\font-awesome.css" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="Content\list-skillmap.css" />
+    <Content Include="Content\skillmap-detail-popup.css" />
+    <Content Include="Content\skillmap-detail.css" />
+    <Content Include="Content\all-progress.css" />
+    <Content Include="Content\CoreValueList.css" />
+    <Content Include="Content\nav1on1dashboard.css" />
+    <Content Include="Content\header1on1.css" />
+    <Content Include="Content\nav1on1General.css" />
+    <Content Include="Content\bonus.css" />
+    <Content Include="Content\setting-sheet.css" />
+    <Content Include="Content\sheet1on1.css" />
+    <Content Include="Content\skill-map.css" />
+    <Content Include="Content\CoreValueTotal.css" />
+    <Content Include="Content\sort-modal.css" />
+    <Content Include="Content\setting-bonus.css" />
+    <Content Include="Content\list-sheet.css" />
+    <Content Include="Content\themes\base\accordion.css" />
+    <Content Include="Content\themes\base\all.css" />
+    <Content Include="Content\themes\base\autocomplete.css" />
+    <Content Include="Content\themes\base\base.css" />
+    <Content Include="Content\themes\base\button.css" />
+    <Content Include="Content\themes\base\core.css" />
+    <Content Include="Content\themes\base\datepicker.css" />
+    <Content Include="Content\themes\base\dialog.css" />
+    <Content Include="Content\themes\base\draggable.css" />
+    <Content Include="Content\themes\base\images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="Content\themes\base\images\ui-bg_flat_75_ffffff_40x100.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_55_fbf9ee_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_65_ffffff_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_75_dadada_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_75_e6e6e6_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_highlight-soft_75_cccccc_1x100.png" />
+    <Content Include="Content\themes\base\images\ui-icons_222222_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_444444_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_454545_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_555555_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_777620_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_777777_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_888888_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_cc0000_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_ffffff_256x240.png" />
+    <Content Include="Content\themes\base\jquery-ui.css" />
+    <Content Include="Content\themes\base\jquery-ui.min.css" />
+    <Content Include="Content\themes\base\menu.css" />
+    <Content Include="Content\themes\base\progressbar.css" />
+    <Content Include="Content\themes\base\resizable.css" />
+    <Content Include="Content\themes\base\selectable.css" />
+    <Content Include="Content\themes\base\selectmenu.css" />
+    <Content Include="Content\themes\base\slider.css" />
+    <Content Include="Content\themes\base\sortable.css" />
+    <Content Include="Content\themes\base\spinner.css" />
+    <Content Include="Content\themes\base\tabs.css" />
+    <Content Include="Content\themes\base\theme.css" />
+    <Content Include="Content\themes\base\tooltip.css" />
+    <Content Include="Content\to-do-tab-partial.css" />
+    <Content Include="Content\to-do.css" />
+    <Content Include="Content\stage-detail-setting.css" />
+    <Content Include="Content\summary-assessment.css" />
+    <Content Include="Content\stage.css" />
+    <Content Include="Content\employee-sheet-detail.css" />
+    <Content Include="Content\income-simulation.css" />
+    <Content Include="Content\salary-format.css" />
+    <Content Include="Content\employee\notification.css" />
+    <Content Include="Content\employee\remandModal.css" />
+    <Content Include="Content\employee\style.css" />
+    <Content Include="Content\employee\style.min.css" />
+    <Content Include="Content\display-order.css" />
+    <Content Include="Content\print.css" />
+    <Content Include="Content\employee-evaluation1on1.css" />
+    <Content Include="Content\administrator\style.scss" />
+    <Content Include="Content\administrator\_common.scss" />
+    <Content Include="Content\administrator\_layout.scss" />
+    <Content Include="Content\administrator\_reset.scss" />
+    <Content Include="Content\administrator\_table.scss" />
+    <Content Include="Content\administrator\_utility.scss" />
+    <Content Include="Content\employee\style.scss" />
+    <Content Include="Content\employee\_common.scss" />
+    <Content Include="Content\employee\_layout.scss" />
+    <Content Include="Content\employee\_reset.scss" />
+    <Content Include="Content\employee\_table.scss" />
+    <Content Include="Content\employee\_utility.scss" />
+    <Content Include="Content\employee\_modal.scss" />
+    <Content Include="Content\administrator\_modal.scss" />
+    <Content Include="App_Data\user_template.pdf" />
+    <Content Include="App_Data\fonts\.gitkeep" />
+    <Content Include="App_Data\fonts\ipag.ttc" />
+    <Content Include="compilerconfig.json" />
+    <Content Include="Content\common\print.css" />
+    <Content Include="App_Data\img\employees\.gitkeep" />
+    <Content Include="App_Data\notification_salary_template_1.pdf" />
+    <Content Include="App_Data\notification_salary_template_2.pdf" />
+    <Content Include="App_Data\notification_bonus_template_1.pdf" />
+    <Content Include="App_Data\notification_bonus_template_2.pdf" />
+    <Content Include="Content\img\notification\お知らせ.png" />
+    <Content Include="Content\img\notification\メール.png" />
+    <Content Include="Content\img\notification\差し戻し.png" />
+    <Content Include="Content\img\notification\承認依頼.png" />
+    <Content Include="Content\img\notification\評価開始.png" />
+    <Content Include="Content\manual.css" />
+    <Content Include="fonts\fontawesome-webfont.svg" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="img\11.png" />
+    <Content Include="img\12.png" />
+    <Content Include="img\13.png" />
+    <Content Include="img\14.png" />
+    <Content Include="img\15.png" />
+    <Content Include="img\svg\Medal11.png" />
+    <Content Include="img\svg\Medal12.png" />
+    <Content Include="img\svg\Medal13.png" />
+    <Content Include="img\svg\Medal14.png" />
+    <Content Include="img\svg\Medal15.png" />
+    <Content Include="img\アドレス帳のアイコン.png" />
+    <Content Include="img\カギアイコン.png" />
+    <Content Include="img\トロフィーアイコン.png" />
+    <Content Include="img\会話アイコン 1.png" />
+    <Content Include="fonts\FontAwesome.otf" />
+    <Content Include="fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="App_Data\notification-file-template\notification_bonus_template_1.pdf" />
+    <Content Include="App_Data\notification-file-template\notification_bonus_template_2.pdf" />
+    <Content Include="App_Data\notification-file-template\notification_salary_template_1.pdf" />
+    <Content Include="App_Data\notification-file-template\notification_salary_template_2.pdf" />
+    <Content Include="manual\【B-CAREER】ユーザーマニュアル%28社員用%29.pdf" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\PublishProfiles\AWS-IIS.pubxml">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="My Project\PublishProfiles\demo.pubxml" />
+    <None Include="My Project\PublishProfiles\Local-IIS.pubxml" />
+    <None Include="My Project\PublishProfiles\本番.pubxml" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="img\1.jpg" />
+    <Content Include="img\10.jpg" />
+    <Content Include="img\2.jpg" />
+    <Content Include="img\3.jpg" />
+    <Content Include="img\4.jpg" />
+    <Content Include="img\5.jpg" />
+    <Content Include="img\6.jpg" />
+    <Content Include="img\7.jpg" />
+    <Content Include="img\8.jpg" />
+    <Content Include="img\9.jpg" />
+    <Content Include="img\arrow.png" />
+    <Content Include="img\graph.png" />
+    <Content Include="img\illust-conpitency.png" />
+    <Content Include="img\illust-hello.png" />
+    <Content Include="img\illust-othes.png" />
+    <Content Include="img\illust-process.png" />
+    <Content Include="img\img-id.png" />
+    <Content Include="img\loading.gif" />
+    <Content Include="img\noimage.png" />
+    <Content Include="img\Sitelogo1.png" />
+    <Content Include="img\SiteLogo2.png" />
+    <Content Include="img\svg\agenda-3527_8e1c51e1-6a4f-45e8-a235-bb8aa4225cb2.svg" />
+    <Content Include="img\svg\angle-right-9_bf0c2296-cf40-4b43-8df7-78505f124b04.svg" />
+    <Content Include="img\svg\auction-2289_0c19b920-230e-41d0-bf48-60318c3c22c4.svg" />
+    <Content Include="img\svg\auction-2289_0c19b920-230e-41d0-bf48-60318c3c22c4_w.svg" />
+    <Content Include="img\svg\business-report-2326_980e7b27-4531-4d72-a42c-6eac32876f0f.svg" />
+    <Content Include="img\svg\certificate-1783_adc3c790-c67b-4f63-be2a-6979335c1eef.svg" />
+    <Content Include="img\svg\contact-2784_782fa6ba-ef00-437a-abea-9df29a89499a.svg" />
+    <Content Include="img\svg\copied-to-clipboard-3924_1eca0631-85b5-4d1e-962d-5e93f8aaf166.svg" />
+    <Content Include="img\svg\crosshair-1522_9eb08101-e56d-42d0-8942-52b8a63d5692.svg" />
+    <Content Include="img\svg\diff_color\flag-2822_10318957-0d35-4228-87ad-39528322ca83.svg" />
+    <Content Include="img\svg\diff_color\message-bubble-4744_1092cefe-65d5-44e1-b6ff-4f1b0a4e231c.svg" />
+    <Content Include="img\svg\edit-1469_a4744fad-fda8-4efe-a217-4f9521002523.svg" />
+    <Content Include="img\svg\edit-text-3925_594b9aa3-50ee-4442-ac89-fee524088d03.svg" />
+    <Content Include="img\svg\favorite-6622_06b39549-fcc8-481e-8b3a-8db8d7832179.svg" />
+    <Content Include="img\svg\favorite-6622_34a230c3-5fd6-47c1-a36b-671927744d0f.svg" />
+    <Content Include="img\svg\favorite-6622_76d1bc44-6a3d-4a9c-a38c-fff95574bcbd.svg" />
+    <Content Include="img\svg\file-loading-3891_46382d29-ff5a-460e-995d-3812c9072584.svg" />
+    <Content Include="img\svg\flag-2822_10318957-0d35-4228-87ad-39528322ca83.svg" />
+    <Content Include="img\svg\flag-2822_10318957-0d35-4228-87ad-39528322ca83_w.svg" />
+    <Content Include="img\svg\heart-2800_69b6434e-8354-4465-9f72-0a52941e4bfa.svg" />
+    <Content Include="img\svg\id-card-2781_b30511ed-f92a-442a-bbcc-e1a5dcfd0aaf.svg" />
+    <Content Include="img\svg\inbox-4712_a306002f-b507-4571-88f8-6da3fda5d6f6.svg" />
+    <Content Include="img\svg\inbox-4712_a306002f-b507-4571-88f8-6da3fda5d6f6_w.svg" />
+    <Content Include="img\svg\key-1504_d78fb944-fd50-498f-a654-2fd47c115679.svg" />
+    <Content Include="img\svg\law-2290_66abfd1b-a5cc-4a83-a555-13d500045e08.svg" />
+    <Content Include="img\svg\list-layout-3545_33d48a99-034e-4ada-a6d1-d35fa6834e7b.svg" />
+    <Content Include="img\svg\man-2713_baee8cdd-d8da-472b-bd55-acdc3bf57050.svg" />
+    <Content Include="img\svg\medal-7797_1e045871-08c8-49f1-8808-8d51a31fd892.svg" />
+    <Content Include="img\svg\medal-7797_a822dc59-d650-4ea4-9e28-0b6a2cfedd74.svg" />
+    <Content Include="img\svg\medal-7797_d2d06b87-4817-420d-adf4-084144b10789.svg" />
+    <Content Include="img\svg\message-bubble-4744_1092cefe-65d5-44e1-b6ff-4f1b0a4e231c.svg" />
+    <Content Include="img\svg\money-2275_f31b1b47-5cb7-4f87-9dc3-44f203069f7d.svg" />
+    <Content Include="img\svg\move-hand-1539_5430f9eb-95ff-4aaa-a59b-62a6acba5eee_w.svg" />
+    <Content Include="img\svg\move-hand-1539_5430f9eb-95ff-4aaa-a59b-62a6acba5eee.svg" />
+    <Content Include="img\svg\new-message-4761_13ded096-4004-4456-940a-045c25b2d497.svg" />
+    <Content Include="img\svg\numbers-3883_562f52c0-d24f-47dd-8a0a-413a15e14b99.svg" />
+    <Content Include="img\svg\orion_lock-opened.svg" />
+    <Content Include="img\svg\people-2778_78f60e4b-2bdf-48bf-bed3-6298cd180379.svg" />
+    <Content Include="img\svg\prize-7802_61c3bead-a8eb-4812-9f51-4d1c09dd58e1.svg" />
+    <Content Include="img\svg\prize-7802_700ae7b9-2626-4f86-a653-e910827647c2.svg" />
+    <Content Include="img\svg\profile-settings-2730_7c5e991d-cfd8-48d7-9391-88645a4795c8.svg" />
+    <Content Include="img\svg\refresh-document-3905_a9eddcc2-79c4-4ed6-b059-61ddce65bb62.svg" />
+    <Content Include="img\svg\sales-performance-up-2332_90325790-41db-4b28-9151-efc88471ce0b.svg" />
+    <Content Include="img\svg\sales-performance-up-2332_90325790-41db-4b28-9151-efc88471ce0b_w.svg" />
+    <Content Include="img\svg\sales-performance-up-2504_4d4a7eea-006f-486a-ac7a-3df6faf48d67.svg" />
+    <Content Include="img\svg\scroll-1782_89e83aab-5f9d-43e3-86c1-0bc43a7a3260.svg" />
+    <Content Include="img\svg\settings-window-1746_d7586e65-20b8-4fdc-9700-9a207558ca5e.svg" />
+    <Content Include="img\svg\sign-out-alt-solid.svg" />
+    <Content Include="img\svg\social-2780_51ea8006-2728-4d83-8c50-2cc70e7c49d6.svg" />
+    <Content Include="img\svg\star-2849_a8bb1aa2-c6fb-42cb-9c24-7bee73d7b769.svg" />
+    <Content Include="img\svg\star-medal-7798_00d630f5-242c-45e2-a8de-ece6e400930a.svg" />
+    <Content Include="img\svg\star-medal-7798_01890cc9-dfc1-4978-aedd-093dc1532860.svg" />
+    <Content Include="img\svg\star-medal-7798_f050e72d-46bb-43f2-ae8f-1a041c6146a0.svg" />
+    <Content Include="img\svg\stars-2851_550f0e1b-7d44-494a-8568-3feb663d9198.svg" />
+    <Content Include="img\svg\statistics-2331_56b6ac63-29a7-4d61-93ce-4d332ca6ce4a.svg" />
+    <Content Include="img\svg\trophy-7803_738699d2-417c-444f-8260-d441d72b33bd.svg" />
+    <Content Include="img\svg\user-address-2736_fae25acb-1ba4-4da0-9734-fa4e5f3add30.svg" />
+    <Content Include="img\svg\user-registration.svg" />
+    <Content Include="img\svg\yen-sign-2246_c7e95c27-f3d3-41c8-8f36-2ae22090389d.svg" />
+    <Content Include="img\svg\yen-sign-2246_c7e95c27-f3d3-41c8-8f36-2ae22090389d_w.svg" />
+    <None Include="packages.config" />
+    <None Include="Scripts\jquery-3.0.0.intellisense.js" />
+    <Content Include="manual\【B-CAREER】ユーザーマニュアル%28管理者用%29.pdf" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Scripts\jquery-3.0.0.js" />
+    <Content Include="Scripts\jquery-3.0.0.min.js" />
+    <Content Include="Scripts\jquery-3.0.0.slim.js" />
+    <Content Include="Scripts\jquery-3.0.0.slim.min.js" />
+    <Content Include="Scripts\jquery-ui-1.12.1.js" />
+    <Content Include="Scripts\jquery-ui-1.12.1.min.js" />
+    <Content Include="Scripts\jquery-ui-i18n.js" />
+    <Content Include="Scripts\jquery-ui-i18n.min.js" />
+    <Content Include="Scripts\jquery-3.0.0.min.map" />
+    <Content Include="Scripts\jquery-3.0.0.slim.min.map" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.6.2.js" />
+    <Content Include="Scripts\page\account\update-email.js" />
+    <Content Include="Scripts\page\account\update-username.js" />
+    <Content Include="Scripts\page\account\update-plan.js" />
+    <Content Include="Scripts\page\account\regist-company.js" />
+    <Content Include="Scripts\page\assessment\assessment-import.js" />
+    <Content Include="Scripts\page\assessment\all-progress.js" />
+    <Content Include="Scripts\page\assessment\assessment.js" />
+    <Content Include="Scripts\page\careerpath-evaluation\evaluation-target.js" />
+    <Content Include="Scripts\page\careerpath-evaluation\evaluation-corevalue.js" />
+    <Content Include="Scripts\page\careerpath-evaluation\period.js" />
+    <Content Include="Scripts\page\careerpath-stage\stage-display.js" />
+    <Content Include="Scripts\page\careerpath-stage\stage.js" />
+    <Content Include="Scripts\page\careerpath-stage\stage-count.js" />
+    <Content Include="Scripts\page\careerpath\careerpath-detail.js" />
+    <Content Include="Scripts\page\careerpath\careerpath-export-import.js" />
+    <Content Include="Scripts\page\careerpath\career-path-display.js" />
+    <Content Include="Scripts\page\careerpath\general-career-path-print.js" />
+    <Content Include="Scripts\page\careerpath\copy-career-path.js" />
+    <Content Include="Scripts\page\careerpath\create-careerpath.js" />
+    <Content Include="Scripts\page\competency\competency-sheet.js" />
+    <Content Include="Scripts\page\evaluation1on1\mothpicker-event.js" />
+    <Content Include="Scripts\page\evaluation1on1\sheet1on1.js" />
+    <Content Include="Scripts\page\evaluation1on1\monthpicker.js" />
+    <Content Include="Scripts\page\evaluation1on1\implement-history.js" />
+    <Content Include="Scripts\page\evaluation1on1\print1on1.js" />
+    <Content Include="Scripts\page\evaluation1on1\popup-employee1on1.js" />
+    <Content Include="Scripts\page\integrated-assessment\summary-assessment-print.js" />
+    <Content Include="Scripts\page\reviewer\reviewer-sheet.js" />
+    <Content Include="Scripts\page\contact\send-mail.js" />
+    <Content Include="Scripts\page\core-value\core-value-list.js" />
+    <Content Include="Scripts\page\core-value\core-value-sheet.js" />
+    <Content Include="Scripts\page\core-value\core-value-total.js" />
+    <Content Include="Scripts\page\assessment\assessment-progress.js" />
+    <Content Include="Scripts\page\assessment\assessment-progresses.js" />
+    <Content Include="Scripts\page\assessment\assessment-employee-core-value.js" />
+    <Content Include="Scripts\page\assessment\assessment-employees.js" />
+    <Content Include="Scripts\page\assessment\assessment-employee.js" />
+    <Content Include="Scripts\page\corp-competency\company-detail.js" />
+    <Content Include="Scripts\page\corp-competency\competency-detail.js" />
+    <Content Include="Scripts\page\corp-competency\create-competency-detail.js" />
+    <Content Include="Scripts\page\corp-role\position-detail.js" />
+    <Content Include="Scripts\page\corp-role\section-detail.js" />
+    <Content Include="Scripts\page\corp\job-classification.js" />
+    <Content Include="Scripts\page\corp\comp-set.js" />
+    <Content Include="Scripts\page\corp\career-path-name.js" />
+    <Content Include="Scripts\page\corp\term-set.js" />
+    <Content Include="Scripts\page\corp\core-v-set.js" />
+    <Content Include="Scripts\page\employee\list-sheet-evaluation1on1.js" />
+    <Content Include="Scripts\page\employee\employee-evaluation1on1.js" />
+    <Content Include="Scripts\page\employee\employee-sheet-retirees.js" />
+    <Content Include="Scripts\page\employee\permission-employee.js" />
+    <Content Include="Scripts\page\employee\employee-sheet-detail.js" />
+    <Content Include="Scripts\page\employee\employee-sheet.js" />
+    <Content Include="Scripts\page\evaluation1on1\nav1on1dashboard.js" />
+    <Content Include="Scripts\page\evaluation1on1\sort-modal.js" />
+    <Content Include="Scripts\page\integrated-assessment\all-assessment.js" />
+    <Content Include="Scripts\page\integrated-assessment\summary-assessment.js" />
+    <Content Include="Scripts\page\master\companies.js" />
+    <Content Include="Scripts\page\master\company-detail.js" />
+    <Content Include="Scripts\page\master\create-competency-detail.js" />
+    <Content Include="Scripts\page\master\competency-detail.js" />
+    <Content Include="Scripts\page\evaluation1on1\nav1on1general.js" />
+    <Content Include="Scripts\page\notification\notification_checkbox.js" />
+    <Content Include="Scripts\page\notification\remand.js" />
+    <Content Include="Scripts\page\payment\daynamic-allowance.js" />
+    <Content Include="Scripts\page\payment\income-simulation.js" />
+    <Content Include="Scripts\page\payment\setting-bonus-table.js" />
+    <Content Include="Scripts\page\payment\setting-bonus.js" />
+    <Content Include="Scripts\page\payment\bonus.js" />
+    <Content Include="Scripts\page\payment\payment-sheet.js" />
+    <Content Include="Scripts\page\payment\salary.js" />
+    <Content Include="Scripts\page\corp\evaluation-grade.js" />
+    <Content Include="Scripts\page\payment\static-allowance.js" />
+    <Content Include="Scripts\page\integrated-assessment\assessment.js" />
+    <Content Include="Scripts\page\skill-map\basic-setting-overview.js" />
+    <Content Include="Scripts\page\setting-sheet\setting-sheet.js" />
+    <Content Include="Scripts\page\skill-map\basic-setting-skillmap.js" />
+    <Content Include="Scripts\page\skill-map\List-skillmap.js" />
+    <Content Include="Scripts\page\skill-map\skillmap-detail.js" />
+    <Content Include="Scripts\page\skill-map\evaluate-criteria.js" />
+    <Content Include="Scripts\page\skill-map\stage-detail-setting.js" />
+    <Content Include="Scripts\page\target\target-sheet-detail.js" />
+    <Content Include="Scripts\page\target\target-sheet.js" />
+    <Content Include="Scripts\page\to-do\to-do-tab-partial.js" />
+    <Content Include="Scripts\page\to-do\to-do.js" />
+    <Content Include="Scripts\respond.js" />
+    <Content Include="Scripts\respond.min.js" />
+    <Content Include="Scripts\util\api.js" />
+    <Content Include="Scripts\util\calc.js" />
+    <Content Include="Scripts\util\button.js" />
+    <Content Include="Scripts\util\datepicker.js" />
+    <Content Include="Scripts\util\modal.js" />
+    <Content Include="Scripts\util\new.js" />
+    <Content Include="Scripts\util\promise-7.0.4.min.js" />
+    <Content Include="Scripts\util\promise-done-7.0.4.min.js" />
+    <Content Include="Scripts\util\sortable.min.js" />
+    <Content Include="Scripts\util\submit.js" />
+    <Content Include="Scripts\util\autoFadeoutAlert.js" />
+    <Content Include="Scripts\util\validation.js" />
+    <Content Include="Scripts\util\converter.js" />
+    <Content Include="Scripts\util\common.js" />
+    <Content Include="Views\Account\ForgotPassword.vbhtml" />
+    <Content Include="Views\Account\ForgotPasswordConfirmation.vbhtml" />
+    <Content Include="Views\Account\Login.vbhtml" />
+    <Content Include="Views\Account\ResetPassword.vbhtml" />
+    <Content Include="Views\Account\ResetPasswordConfirmation.vbhtml" />
+    <Content Include="Views\Employee\EmployeeImportCSV.vbhtml" />
+    <Content Include="Views\Employee\EmployeeSheet.vbhtml" />
+    <Content Include="Views\Employee\EmployeeSheetDetail.vbhtml" />
+    <Content Include="Views\Employee\EmployeeSheetRetirees.vbhtml" />
+    <Content Include="Views\Employee\PermissionEmployee.vbhtml" />
+    <Content Include="Views\Employee\PermissionEmployeeSheetDetail.vbhtml" />
+    <Content Include="Views\Employee\RemindEmployeeRegistration.vbhtml" />
+    <Content Include="Views\Evaluation1on1\Dashboard1on1.vbhtml" />
+    <Content Include="Views\Evaluation1on1\GetToDo.vbhtml" />
+    <Content Include="Views\Evaluation1on1\ImplementHistory.vbhtml" />
+    <Content Include="Views\Evaluation1on1\Index.vbhtml" />
+    <Content Include="Views\Evaluation1on1\ListEmployee1on1.vbhtml" />
+    <Content Include="Views\Evaluation1on1\ListSheet.vbhtml" />
+    <Content Include="Views\Evaluation1on1\SettingSheet.vbhtml" />
+    <Content Include="Views\Evaluation1on1\Sheet1on1.vbhtml" />
+    <Content Include="Views\Evaluation1on1\ToDo.vbhtml" />
+    <Content Include="Views\Evaluation1on1\_General1on1.vbhtml" />
+    <Content Include="Views\Evaluation1on1\_General1on1.vbhtml" />
+    <Content Include="Views\Evaluation1on1\_ToDoTabPartial.vbhtml" />
+    <Content Include="Views\Shared\Lockout.vbhtml" />
+    <Content Include="Views\Account\RegistEmail.vbhtml" />
+    <Content Include="Views\Account\RegistEmailConfirmation.vbhtml" />
+    <Content Include="Views\Account\RegistAdmin.vbhtml" />
+    <Content Include="Views\Shared\ErrorMessage.vbhtml" />
+    <Content Include="Views\Shared\_ErrorMessagePartial.vbhtml" />
+    <Content Include="Views\Account\RegistCompany.vbhtml" />
+    <Content Include="Views\Shared\Corp\_CorpSettingFormTabPartial.vbhtml" />
+    <Content Include="Views\CorpCoreValue\CoreValue.vbhtml" />
+    <Content Include="Views\CorpRole\Section.vbhtml" />
+    <Content Include="Views\CorpRole\SectionDetail.vbhtml" />
+    <Content Include="Views\CorpRole\Position.vbhtml" />
+    <Content Include="Views\CorpRole\PositionDetail.vbhtml" />
+    <Content Include="Views\Shared\_MessagePartial.vbhtml" />
+    <Content Include="Views\Payment\Payment.vbhtml" />
+    <Content Include="Views\Payment\Salary.vbhtml" />
+    <Content Include="Views\Payment\Bonus.vbhtml" />
+    <Content Include="Views\Payment\StaticAllowance.vbhtml" />
+    <Content Include="Views\Payment\Incomes.vbhtml" />
+    <Content Include="Views\Payment\DynamicAllowance.vbhtml" />
+    <Content Include="Views\Assessment\Assessment.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentEmployees.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentEmployee.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentProgresses.vbhtml" />
+    <Content Include="Views\CoreValue\CoreValueSheet.vbhtml" />
+    <Content Include="Views\CoreValue\CoreValueList.vbhtml" />
+    <Content Include="Views\CoreValue\CoreValueTotal.vbhtml" />
+    <Content Include="Views\Competency\CompetencySheet.vbhtml" />
+    <Content Include="Views\Target\TargetSheet.vbhtml" />
+    <Content Include="Views\Target\TargetSheetDetail.vbhtml" />
+    <Content Include="Views\PersonalProgress\Progress.vbhtml" />
+    <Content Include="Views\Reviewer\Reviewer.vbhtml" />
+    <Content Include="Views\CareerPath\CareerPath.vbhtml" />
+    <Content Include="Views\Notification\Remand.vbhtml" />
+    <Content Include="Views\Shared\Parts\_BreadCrumb.vbhtml" />
+    <Content Include="Views\Account\RegistEmployee.vbhtml" />
+    <Content Include="Views\Home\_Admin.vbhtml" />
+    <Content Include="Views\Home\_General.vbhtml" />
+    <Content Include="Views\Notification\NotificationDetail.vbhtml" />
+    <Content Include="Views\Account\ForgotPasswordEmployee.vbhtml" />
+    <Content Include="Views\EmployeeProfile\ImportImage.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentProgress.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetHeader.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetBody.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetBodySelfCheck.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetBodyBossCheck.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetBodyPlan.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetHeader.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetBody.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetBodyPlan.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetBodyCheckComment.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetBodyCheckGrade.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetCommentTableSelf.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetCommentTableRemand.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetCommentTableSelf.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetCommentTableBoss.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetCommentTableRemand.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Footer.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Header.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Modal.vbhtml" />
+    <Content Include="Views\Shared\Parts\_HeaderLogin.vbhtml" />
+    <Content Include="Views\Shared\Parts\_HeaderNoLogin.vbhtml" />
+    <Content Include="Views\Home\_GeneralHello.vbhtml" />
+    <Content Include="Views\Home\_GeneralNews.vbhtml" />
+    <Content Include="Views\Home\_GeneralCareerpath.vbhtml" />
+    <Content Include="Views\Home\_GeneralMenuProgress.vbhtml" />
+    <Content Include="Views\Home\_GeneralMenuOther.vbhtml" />
+    <Content Include="Views\Home\_GeneralCareerpathLeftGraphbar.vbhtml" />
+    <Content Include="Views\Home\_GeneralCareerpathLeftStageinfo.vbhtml" />
+    <Content Include="Views\Home\_GeneralCareerpathRightYourstage.vbhtml" />
+    <Content Include="Views\Shared\Parts\_CareerpathGetStageImage.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_PersonalProgress.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_PersonalProgressTargetHalfFirst.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_PersonalProgressTargetHalfSecond.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_PersonalProgressCompetency.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_PersonalProgressCorevalue.vbhtml" />
+    <Content Include="Views\Home\News.vbhtml" />
+    <Content Include="Views\Payment\SettingBonus.vbhtml" />
+    <Content Include="Views\Shared\Parts\_NavAdmin.vbhtml" />
+    <Content Include="Views\Shared\Parts\_NavGeneral.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPathStage.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPathMedal.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_役割責任.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_理念共感.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_求める成果.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_コンピテンシー.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_ステージを卒業する状態.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_組織での格付.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_習得標準期間.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_想定年齢.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_プレマネバランス.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_年収.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_拡張1.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_拡張2.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetCommentTableBoss.vbhtml" />
+    <Content Include="Views\Shared\Headers\_SelfProgressManagement.vbhtml" />
+    <Content Include="Views\Shared\Headers\_BossProgressReview.vbhtml" />
+    <Content Include="Views\Shared\Headers\_BossCoreValueReview.vbhtml" />
+    <Content Include="Views\Shared\Headers\_CareerPathSetting.vbhtml" />
+    <Content Include="Views\Shared\Headers\_Assessment.vbhtml" />
+    <Content Include="Views\Shared\Headers\_CorpRole.vbhtml" />
+    <Content Include="Views\Shared\Headers\_Employee.vbhtml" />
+    <Content Include="Views\Shared\Headers\_Payment.vbhtml" />
+    <Content Include="Views\CareerPath\CareerPathPrint.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath.vbhtml" />
+    <Content Include="Views\Home\_GeneralMenuButtons.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_業務.vbhtml" />
+    <Content Include="Views\Account\_利用規約.vbhtml" />
+    <Content Include="Views\Master\Companies.vbhtml" />
+    <Content Include="Views\Master\CompanyDetail.vbhtml" />
+    <Content Include="Views\Master\Competencies.vbhtml" />
+    <Content Include="Views\Master\CompetencyDetail.vbhtml" />
+    <Content Include="Views\Master\CreateCompetencyDetail.vbhtml" />
+    <Content Include="Views\Shared\Parts\_NavMaster.vbhtml" />
+    <Content Include="Views\Home\_Master.vbhtml" />
+    <Content Include="Views\CorpCompetency\Competencies.vbhtml" />
+    <Content Include="Views\CorpCompetency\CompetencyDetail.vbhtml" />
+    <Content Include="Views\CorpCompetency\CreateCompetencyDetail.vbhtml" />
+    <Content Include="Views\Shared\Headers\_CompetencySetting.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation.vbhtml" />
+    <Content Include="Views\Shared\Headers\_EvaluationGradeSetting.vbhtml" />
+    <Content Include="Views\Account\UpdatePlan.vbhtml" />
+    <Content Include="Views\Shared\Headers\_Master.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentEmployeeCoreValue.vbhtml" />
+    <Content Include="Views\Target\_TargetSheetBodyPlanComment.vbhtml" />
+    <Content Include="Views\Competency\_CompetencySheetBodyPlanComment.vbhtml" />
+    <Content Include="Views\History\PastEvaluation.vbhtml" />
+    <Content Include="Views\Contact\SendMail.vbhtml" />
+    <Content Include="Views\Contact\SendMailResult.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationIncomeYearly.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationBonus.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationIncomeMonthly.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationStaticAllowance.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationSalary.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationDynamicAllowance.vbhtml" />
+    <Content Include="Views\Payment\IncomeSimulation\_IncomeSimulationBonusMonthBase.vbhtml" />
+    <Content Include="Views\Shared\Reviewer\_ReviewerTabPartial.vbhtml" />
+    <Content Include="Views\CareerPath\Setting.vbhtml" />
+    <Content Include="Views\Shared\CareerPath\_CareerPathTabPartial.vbhtml" />
+    <Content Include="Views\CareerPathStage\StageCount.vbhtml" />
+    <Content Include="Views\Shared\CareerPath\_CareerPathStageTabPartial.vbhtml" />
+    <Content Include="Views\CareerPathStage\Stage.vbhtml" />
+    <Content Include="Views\CareerPathStage\StageDisplay.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\Period.vbhtml" />
+    <Content Include="Views\Shared\CareerPath\_CareerPathEvaluationTabPartial.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\GradeCount.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\EvaluationCoreValue.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\EvaluationTarget.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\_EvaluationTabPartial.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\_GradeTabPartial.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\GradeValue.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\GradeEvaluation.vbhtml" />
+    <Content Include="Views\CareerPath\CreateCareerPath.vbhtml" />
+    <Content Include="Views\CareerPath\CareerPathDetail.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\_Assessment2PhaseRead.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\_Assessment2PhaseEdit.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\_Assessment1PhaseEdit.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\_AssessmentEdit.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\Assessment.vbhtml" />
+    <Content Include="Views\Shared\Headers\_CoreValueSetting.vbhtml" />
+    <Content Include="Views\Assessment\_AssessmentProgresses.vbhtml" />
+    <Content Include="Views\Assessment\_AssessmentEmployees.vbhtml" />
+    <Content Include="Views\EmployeeProfile\CurrentAssessment.vbhtml" />
+    <Content Include="Views\Assessment\_AssessmentTab.vbhtml" />
+    <Content Include="Views\Account\UpdateUserName.vbhtml" />
+    <Content Include="Views\Reviewer\ReviewerAll.vbhtml" />
+    <Content Include="Views\Payment\SettingBonusTable.vbhtml" />
+    <Content Include="Views\Notification\RemandCoreValue.vbhtml" />
+    <Content Include="Views\Account\UpdateEmailAddress.vbhtml" />
+    <Content Include="Views\Target\TargetSheetExplation.vbhtml" />
+    <Content Include="Views\Competency\CompetencySheetExplation.vbhtml" />
+    <Content Include="Views\CoreValue\CoreValueSheetExplation.vbhtml" />
+    <Content Include="Views\Assessment\AssessmentImportCSV.vbhtml" />
+    <Content Include="Views\Shared\autoFadeOutAlert.vbhtml" />
+    <Content Include="Views\Target\_RemandModal.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralCareerPathPrint.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_GeneralCareerPath.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_GeneralCareerpathLeftGraphbar.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_GeneralCareerpathLeftStageinfo.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_GeneralCareerpathRightYourstage.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_CareerpathGetStageImage.vbhtml" />
+    <Content Include="Views\CareerPath\GeneralParts\_GeneralCareerPathHeader.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_拡張3.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_拡張4.vbhtml" />
+    <Content Include="Views\CareerPath\Parts\_CareerPath_拡張5.vbhtml" />
+    <Content Include="Views\Home\ManualDownload.vbhtml" />
+    <Content Include="Views\Shared\Headers\_Permission.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Header1on1.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Nav1on1General.vbhtml" />
+    <Content Include="Views\Shared\Parts\_SortModal.vbhtml" />
+    <Content Include="Views\Shared\Parts\_Nav1on1Dashboard.vbhtml" />
+    <Content Include="Views\SettingSkillMap\SettingAssessee.vbhtml" />
+    <Content Include="Views\PersonalProgress\AllProgress.vbhtml" />
+    <Content Include="Views\Shared\Headers\_AllProgress.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_AllPersonalProgress.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_AllPersonalProgressCompetency.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_AllPersonalProgressCorevalue.vbhtml" />
+    <Content Include="Views\SettingSkillMap\EvaluationCriteria.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_EmployeeModal.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_RegistCriteriaNameModal.vbhtml" />
+    <Content Include="Views\SettingSkillMap\SettingSkillMapDetail.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_AllPersonalProgressTargetHalfFirst.vbhtml" />
+    <Content Include="Views\Shared\PersonalProgress\_AllPersonalProgressTargetHalfSecond.vbhtml" />
+    <Content Include="Views\Shared\Parts\_CareerpathGetStageImageHome.vbhtml" />
+    <Content Include="Views\Shared\Parts\_ListEmployeePopup.vbhtml" />
+    <Content Include="Views\Shared\Parts\_CreateSheet.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\Evaluate.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_SearchSkillMapModal.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_SearchEmployeeModal.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_TableOverallAvarageScore.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_TableLevelSkillMap.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_SelectSkillMapDisplay.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_ShowSkillMap.vbhtml" />
+    <Content Include="Views\EvaluateSkillMap\_SidebarEvaluation.vbhtml" />
+    <Content Include="Views\Shared\Headers\_SettingSkillMap.vbhtml" />
+    <Content Include="Views\Evaluation1on1\_HeaderCommon1on1.vbhtml" />
+    <Content Include="Views\Shared\Parts\_TaskSheet1on1Modal.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\SummaryAssessment.vbhtml" />
+    <Content Include="Views\Shared\Headers\_SummaryAssessment.vbhtml" />
+    <Content Include="Views\SettingSkillMap\BasicSettingOverview.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_RegistSkillMapBasicSettingModal.vbhtml" />
+    <Content Include="Views\SettingSkillMap\StageDetailSetting.vbhtml" />
+    <Content Include="Views\Shared\Parts\_SortModalInPopup.vbhtml" />
+    <Content Include="Views\Employee\_EmployeeTabPartial.vbhtml" />
+    <Content Include="Views\SettingSkillMap\SettingPermissionViewEvaluate.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_SettingSkillMapMajor.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_SettingSkillMapMiddle.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_SettingSkillMapSkill.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_SettingSkillMapSmall.vbhtml" />
+    <Content Include="Views\Shared\Headers\_AllAssessment.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_Sidebar.vbhtml" />
+    <Content Include="Views\Target\_SavedCommentModal.vbhtml" />
+    <Content Include="Views\Competency\CompetencySheetPrints.vbhtml" />
+    <Content Include="Views\SettingSkillMap\ListSkillMap.vbhtml" />
+    <Content Include="Views\SettingSkillMap\SkillBasicSetting.vbhtml" />
+    <Content Include="Views\IntegratedAssessment\AllAssessment.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_RegistSkillMapBasicSettingStageNameModal.vbhtml" />
+    <Content Include="Views\SettingSkillMap\_EvaluationCriteriaTable.vbhtml" />
+    <Content Include="Views\CareerPathEvaluation\_periodTable.vbhtml" />
+    <Content Include="Views\Target\TargetSheetPrints.vbhtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Content\Site.css" />
+    <Content Include="Scripts\_references.js" />
+    <Content Include="Views\_ViewStart.vbhtml" />
+    <Content Include="Views\Home\Index.vbhtml" />
+    <Content Include="Views\Shared\Error.vbhtml" />
+    <Content Include="Views\Shared\_Layout.vbhtml" />
+    <Content Include="Views\Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Content\period\" />
+    <Folder Include="logs\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Project_Readme.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets')" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>0</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52044/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Import Project="..\packages\BuildWebCompiler.1.12.405\build\BuildWebCompiler.targets" Condition="Exists('..\packages\BuildWebCompiler.1.12.405\build\BuildWebCompiler.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\BuildWebCompiler.1.12.405\build\BuildWebCompiler.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\BuildWebCompiler.1.12.405\build\BuildWebCompiler.targets'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

@@ -1,0 +1,93 @@
+﻿.table-wrapper {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+th, td {
+    min-width: 80px; 
+    max-width: 300px;
+    word-wrap: break-word;
+    word-break: break-word; 
+    white-space: normal;
+    overflow: hidden;
+}
+table tr td{
+    padding: 5px 5px 5px 5px;
+    width: 100%;
+    white-space: nowrap;
+    text-align: center;
+    table-layout: auto;
+}
+
+.table-period tr th {
+    text-align: center;
+    white-space: nowrap;
+    background-color: #ccc;
+}
+.form-item{
+    width: 100%;
+    margin-bottom: 0px;
+}
+.form-item .form-item_answer {
+    width: 100%;
+}
+.form-control {
+}
+.table-period tr th.col-th {
+    text-align: left;
+}
+
+.l-midashi {
+    width: 100%;
+    margin-bottom: 18px !important;
+}
+
+form.form-horizontal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1082px;
+    margin: 0 auto;
+}
+.form-item .form-item_validation_wrapper {
+    width: 100%;
+}
+.form-item .form-item_ttl {
+    width: 100%;
+    font-weight: bold;
+    text-align: right;
+    padding-right: 0px;
+}
+
+.checkbox-group{
+    text-align: left;
+    padding-left:10px;
+}
+
+.bottom-th {
+    font-size: 10px;
+}
+input.ex-form-checkbox{
+    margin-right: 10px;
+}
+
+.ui-datepicker table {
+    width: 100%;
+    font-size: .9em;
+    border-collapse: collapse;
+    margin: 0 0 .4em;
+    table-layout: fixed;
+}
+
+.table-period{
+    margin-top: 40px;
+}
+.error-message-area{
+    font-weight: 600;
+    color: red;
+    padding-top: 45px;
+    text-align: center;
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-labelledby="title"
+aria-describedby="desc" role="img" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Favorite</title>
+  <desc>A flat styled icon from Orion Icon Library.</desc>
+  <path data-name="layer1"
+  fill="#49d35e" d="M33 45.969L16 57.942l7-19.963L6 26h21l6-19.955L39 26h21L44 37.979l6.031 20.076L33 45.969z"></path>
+  <path data-name="opacity" opacity=".15" d="M27 26H6l17 11.979-7 19.963 17-11.973V6.045L27 26z"></path>
+</svg>

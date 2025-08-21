@@ -1,0 +1,89 @@
+//----------------------------------------------------------------------
+//  変数
+//----------------------------------------------------------------------
+//当てはめる変数
+
+// Colors
+$bblack: #555;
+$bRed: #ca3935;
+$bgrey-light: #f5f5f4;
+$bgrey-middle: #e4e4e4;
+$bgrey-dark: #6f6f6f;
+$bgyellow: #fffbc3;
+
+
+//contents-maincolor
+$color-careerpath: #7ec278;
+$color-corevalue: #d28044;
+$color-competency: #64a7b2;
+
+// text-size
+$t-small: 12px;
+$t-normal: 14px;
+$t-mid: 16px;
+$t-midlarge: 18px;
+$t-subttl: 20px;
+$t-big: 24px;
+$t-ttl: 26px;
+
+
+//text-color
+$t-text: #555;
+$t-black: #000;
+$t-white: #fff;
+$t-dark: #6f6f6f;
+$t-red: #ca3935;
+
+//contents-width
+$conWidth-xslim: 680px;
+$conWidth-slim: 800px;
+$conWidth-middle: 1124px;
+$conWidth-wide: 1200px;
+$conWidth-xwide: 1400px;
+
+
+//content-color
+$green: #7ec278;
+$blue: #64a7b1;
+$light-blue: #eff6f7;
+$blick: #d28044;
+$beige: #f3f2e8;
+$pink: #d2a292;
+$orange: #e6a73e;
+$viridian: #48656b;
+$dark-cyan-blue: #005060;
+
+// Paths
+$imgPath: './img/';
+$transitionTime: .2s;
+
+
+//table color
+$table-light: #f3f2e8;
+$table-dark: #dadfe5;
+
+/*///////////スマホ共通規則　////////////*/
+
+// .only_pc,
+// .only_pc img,
+// .pc_only,
+// .pc_only img {
+//     display: block;
+// }
+// .only_sp,
+// .sp_only {
+//     display: none;
+// }
+
+// @media screen and (max-width: 768px) {
+//     .only_pc,
+//     .pc_only {
+//         display: none;
+//     }
+//     .only_sp,
+//     .sp_only {
+//         display: block;
+//     }
+// }
+
+

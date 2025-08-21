@@ -1,0 +1,133 @@
+﻿.task-container {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.task-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.task-body {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.viewModalScreenLock {
+    height: 100%;
+    left: 0px;
+    position: fixed;
+    top: 8%;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(192, 192, 192, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.viewModal {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    width: 40%;
+    border-radius: 3px 3px 0px 0px;
+    min-width: 400px;
+}
+
+.viewModalHead {
+    background-color: #ffbe42;
+    font-weight: bold;
+    height: 48px !important;
+    position: relative;
+    border-radius: 3px 3px 0px 0px;
+    margin: 1px;
+}
+
+    .viewModalHead label {
+        color: white;
+        font-size: 24px;
+        text-align: left;
+        padding-left: 20px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+.viewModalTableDiv {
+    padding: 25px 60px;
+    border-top: solid 1px;
+    border-bottom: solid 1px;
+    border-color: #fff;
+}
+
+.viewModalButtonDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    border-top: solid 1px #fff;
+}
+
+.viewModalButtonDiv_Wide {
+    height: 80px !important;
+}
+
+.form-horizontal .form-group {
+    margin: 10px 0;
+}
+
+#taskContent {
+    margin-top: 10px !important;
+    width: 100% !important;
+}
+
+#DueDate {
+    margin-top: 10px;
+}
+
+.date-picker-container {
+    display: flex;
+    align-items: center;
+}
+
+.calendar-icon {
+    background: #eee;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-left: none;
+    cursor: pointer;
+}
+
+.task-footer {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.error-message {
+    display: none;
+    color: red;
+    font-size: 13px;
+    margin-top:15px;
+}
+
+.text-danger {
+    color: red;
+}
+
+
+.btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+    .btn btn-default btn-default {
+        font-size: 40px;
+    }

@@ -1,0 +1,96 @@
+﻿#tab-notification {
+    width: 600px;
+    margin: 50px auto;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.tab-header {
+    background-color: #dcdcdc;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tab-button {
+    background-color: #444;
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.tab-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.selection-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.selection-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.selection-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.selection-list {
+    width: 200px;
+    height: 200px;
+    border: 1px solid #333;
+    padding: 5px;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.arrow-button {
+    font-size: 20px;
+    padding: 5px 15px;
+    cursor: pointer;
+    border: 1px solid #333;
+    background-color: #fff;
+}
+
+.hide {
+    display: none;
+}
+
+.wrapper-stage-nav {
+    text-align: center;
+    margin: 50px;
+}
+
+.stage-nav {
+    cursor: pointer;
+    text-align: center;
+    margin: 9px;
+    padding: 10px;
+    width: 45px;
+    border: 1px solid black;
+    background-color: #ccc;
+    color: #777;
+}
+
+.stage-nav.active {
+    background-color: #555;
+    color: white !important;
+}

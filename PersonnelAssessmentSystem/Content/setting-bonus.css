@@ -1,0 +1,52 @@
+﻿.description {
+    margin: auto;
+    width: 50%;
+    padding: 10px 20px;
+    background-color: #ccc;
+}
+
+.description_title {
+    font-weight: bold;
+}
+
+.description_item {
+    margin: 10px;
+}
+
+.fix-allowance {
+    text-align: left !important;
+    padding-left: 40px !important;
+    padding-right: 0px !important;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 15px 15px 35px 300px;
+}
+
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.form-item-check {
+    border-radius: 8px;
+    max-width: 560px;
+    margin: 0 auto;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+}
+
+.work-allowance {
+    text-align: left !important;
+    padding-left: 220px !important;
+    padding-right: 0px !important;
+}

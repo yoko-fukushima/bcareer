@@ -1,0 +1,38 @@
+﻿.table-title-small {
+    color: black;
+    background-color: #d3d3d3;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 25px;
+    padding: 10px;
+}
+
+.table-title-general {
+    color: #fff;
+    background-color: #008000;
+    width: 100%;
+    font-size: 35px;
+    text-align: center;
+    margin: 25px 0 25px 0;
+    padding: 10px;
+}
+
+.table-title-reviewer {
+    color: #fff;
+    background-color: #FF0000;
+    width: 100%;
+    font-size: 35px;
+    text-align: center;
+    margin: 25px 0 25px 0;
+    padding: 5px;
+}
+
+.table-title-admin {
+    color: #fff;
+    background-color: #FF0000;
+    width: 100%;
+    font-size: 35px;
+    text-align: center;
+    margin: 25px 0 25px 0;
+    padding: 5px;
+}

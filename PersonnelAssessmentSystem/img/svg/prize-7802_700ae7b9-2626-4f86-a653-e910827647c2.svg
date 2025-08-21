@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-labelledby="title"
+aria-describedby="desc" role="img" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Prize</title>
+  <desc>A flat styled icon from Orion Icon Library.</desc>
+  <path data-name="layer3"
+  fill="#b6edbe" d="M31 52.935L19.875 61l4.285-12.996L13 40.001h13.773L31 27l4.227 13.001H49l-11.16 8.003L42.125 61 31 52.935z"></path>
+  <path data-name="layer2" fill="#83e191" d="M14.998 1L23 40h3.773L31 26.999V1H14.998z"></path>
+  <path data-name="layer1" fill="#8be398" d="M31 1v25.999L35.227 40h3.771L47 1H31z"></path>
+  <path data-name="opacity" fill="#000064" opacity=".1" d="M14.998 1L23 40l-10 .001 11.16 8.003L19.875 61 31 52.935V1H14.998z"></path>
+</svg>

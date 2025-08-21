@@ -1,0 +1,16 @@
+@media print {
+    .hidden-print {
+        display: none !important;
+    }
+    .content-print {
+        margin: 0px !important;
+        padding: 0px !important;
+    }
+    .horizontal_scroll .l-crpath-table table tr td {
+        font-size: 10px !important;
+    }
+}
+
+body {
+    -webkit-print-color-adjust: exact;
+}

@@ -1,0 +1,77 @@
+﻿.table-container {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+table.otherstable_evaluation_360 {
+    width: 100%; 
+    border: 2px solid #555;
+    table-layout: auto;
+}
+
+    table.otherstable_evaluation_360 th,
+    table.otherstable_evaluation_360 td {
+        padding: 15px;
+        text-align: center;
+        border: 1px solid #6f6f6f;
+        word-wrap: break-word;
+        white-space: normal;
+    }
+
+    table.otherstable_evaluation_360 th {
+        background-color: #f3f2e8;
+        font-size: 16px;
+    }
+
+        table.otherstable_evaluation_360 th.t-red {
+            color: #fff;
+            background-color: #ca3935;
+            font-size: 22px;
+            text-align: left;
+            padding: 20px;
+            padding-left: 250px;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        table.otherstable_evaluation_360 th.t-grey {
+            background-color: #e4e4e4;
+        }
+
+    table.otherstable_evaluation_360 td {
+        vertical-align: middle;
+        padding: 20px;
+        min-width: 163.33px;
+    }
+
+        table.otherstable_evaluation_360 td.t-yellow {
+            background-color: #fffbc3;
+        }
+
+        table.otherstable_evaluation_360 td.t-red {
+            color: #ca3935;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+    table.otherstable_evaluation_360 tr.t-border {
+        border-bottom: 2px solid #555;
+    }
+
+    table.otherstable_evaluation_360 tr.evaluator td:first-child {
+        width: auto !important;
+        min-width: 50px; 
+    }
+
+    table.otherstable_evaluation_360 tr.evaluator td:nth-child(2) {
+        text-align: left;
+        min-width: 254px;
+        word-wrap: break-word;
+        white-space: normal;
+    }
+
+.table-container {
+    overflow-x: auto; 
+}

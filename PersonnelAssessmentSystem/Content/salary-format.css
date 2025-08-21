@@ -1,0 +1,82 @@
+﻿.salary-form {
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    justify-content: center;
+    width: 96%;
+}
+
+.salary-form .form-label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 20px;
+    padding: 0px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px; 
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+}
+
+.radio-item label {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="radio"].bonus-type {
+    cursor: pointer;
+}
+
+.salary-form .form-label-increase {
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.increase-2 {
+    width: 98% !important;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+.radio-group-increase .radio-item {
+    padding-bottom: 10px;
+}
+
+.form-item .form-item_ttl.half {
+    width: 66% !important;
+    padding: 0px !important;
+}
+
+.l-contents-wrapp {
+    max-width: 1600px !important;
+}
+
+.l-largetable-wrapp {
+    max-width: 1600px !important;
+}
+
+.l-largetable-wrapp .input-with-text .form-control {
+    padding: 6px 0px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+table.t-paymentsalary td:first-child, th:first-child {
+    white-space: nowrap;
+    width: 150px; 
+}
+
+.increase-row .input-with-text {
+    display: flex !important;
+    align-items: center !important;
+}

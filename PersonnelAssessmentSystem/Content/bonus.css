@@ -1,0 +1,11 @@
+﻿.l-contents-wrapp {
+    max-width: 1400px !important;
+}
+
+.l-largetable-wrapp {
+    max-width: 1400px !important;
+}
+
+.l-largetable-wrapp .input-with-text .form-control {
+    padding: 6px 0px !important;
+}

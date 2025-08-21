@@ -1,0 +1,15 @@
+﻿
+.input-with-text {
+    display: flex;
+    align-items: center; 
+    gap: 8px; 
+    width: fit-content;
+}
+
+.side-text {
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+

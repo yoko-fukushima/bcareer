@@ -1,0 +1,33 @@
+﻿@media print {
+    @page {
+        margin: 10mm;
+    }
+
+    @page {
+        @bottom-center {
+            content: counter(page) " / " counter(pages);
+            font-size: 12px;
+        }
+
+        @top-left {
+            content: "";
+        }
+    }
+}
+
+.l-stageinfo::before {
+    left: 0% !important;
+    margin-left: 15px !important;
+}
+
+.l-top-careerpath {
+    padding-bottom: 30px !important;
+}
+
+.g-info {
+    text-align:center !important;
+}
+
+.l-whitebox {
+    overflow: hidden;
+}

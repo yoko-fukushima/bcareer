@@ -1,0 +1,66 @@
+﻿
+.wrap {
+    padding-left: 5%;
+}
+
+.form-control.w100 {
+    width: 50%;
+    margin-bottom: 15px;
+    margin-top: 3px
+}
+
+select {
+    width: 300px;
+    padding: 8px;
+    margin-bottom: 10px;
+    margin-top: 3px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    box-sizing: border-box;
+}
+
+table {
+    background: white;
+}
+
+
+table th, td {
+    padding: 10px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+table th {
+    background-color: #005060;
+    font-weight: bold;
+    color: white;
+}
+
+table th:nth-child(3), 
+table th:first-child{
+    width: 15%;
+}
+
+table td:first-child, td:nth-child(3) {
+    text-align: center;
+}
+table td:nth-child(2n){
+    text-align: left;
+}
+
+.skill-map-basic-table-box {
+    display: flex;
+}
+
+.skill-map-basic-table {
+    width: 50%;
+}
+
+    .skill-map-basic-table table {
+        padding-top: 20px;
+    }
+
+.skill-map-basic-input-form{
+    width: 50%;
+}

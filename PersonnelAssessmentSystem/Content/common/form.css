@@ -1,0 +1,169 @@
+.custom-combobox {
+    position: relative;
+    display: inline-block;
+    margin-right: 0px;
+    border-radius: 3px 0px 0px 3px;
+    width: 300px;
+}
+
+.custom-combobox-toggle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin-left: -1px;
+    padding: 0;
+    padding-top: 8px;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #ccc;
+    border-radius: 0px 3px 3px 0px;
+    text-align: center;
+    background-color: white;
+}
+
+.ui-autocomplete {
+    max-height: 200px;
+    overflow-y: auto; /* prevent horizontal scrollbar */
+    overflow-x: hidden; /* add padding to account for vertical scrollbar */
+    z-index: 1000 !important;
+}
+
+.wrapper-tab {
+    margin: auto;
+    width: 80%;
+    display: flex;
+    border-bottom: 1px solid #555;
+    margin-bottom: 50px;
+}
+
+.wrapper-tab .tab {
+    cursor: pointer;
+    background-color: #ccc;
+    color: #777;
+    margin-right: 10px;
+    padding: 15px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.wrapper-tab .tab.active {
+    background-color: #555;
+    color: white;
+}
+
+.tooltip {
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltip > div {
+    display: flex;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: .3em 1em;
+    border-radius: 3px;
+    background-color: #7ec278;
+    color: #ffffff;
+    font-weight: 300;
+    width: 200px;
+    transition: opacity .3s;
+}
+
+.tooltip > div::before {
+    position: absolute;
+    top: -6px;
+    width: 9px;
+    height: 6px;
+    background-color: inherit;
+    clip-path: polygon(50% 0, 0 100%, 100% 100%);
+    content: '';
+}
+
+.tooltip:hover > div {
+    visibility: visible;
+    opacity: 1;
+}
+
+.number-notification {
+    position: absolute;
+    margin: -35px 0px 0px 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    z-index: 10;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.margin-300 {
+    margin-left: 299px;
+}
+
+.custom-select {
+    position: relative;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.selected-option {
+    padding: 10px;
+    flex-grow: 1;
+    background-color: #f9f9f9;
+}
+
+.dropdown-icon {
+    position: absolute;
+    right: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.options-container {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    z-index: 10;
+}
+
+.custom-option {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+    .custom-option:last-child {
+        border-bottom: none;
+    }
+
+    .custom-option:hover {
+        background-color: #f0f0f0;
+    }
+
+.status-option-inside {
+    display: inline-block;
+    padding: 6px 12px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    min-width: 80px;
+    margin-right: 10px;
+}

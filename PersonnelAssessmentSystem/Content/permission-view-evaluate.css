@@ -1,0 +1,9 @@
+.head-table-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.head-table-text p{
+    width: 500px;
+}

@@ -1,0 +1,68 @@
+﻿.sort-display-permission-page {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+    .sort-display-permission-page #sortPopup {
+        top: 34px;
+    }
+
+    .sort-display-permission-page i {
+        margin-bottom: 0px;
+    }
+
+.filter-and-sort-permission {
+    display: flex;
+    padding: 14px;
+}
+
+.filter-box-search {
+    position: relative;
+    width: 220px;
+    margin-left: 20px;
+}
+
+    .filter-box-search > i {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        cursor: pointer;
+    }
+
+table.t-employeelist > thead > tr:nth-child(1) > th,
+table.t-employeelist > thead > tr:nth-child(2) > th:nth-child(1),
+table.t-employeelist > thead > tr:nth-child(2) > th:nth-child(2),
+table.t-employeelist > thead > tr:nth-child(2) > th:nth-child(3),
+table.t-employeelist > thead > tr:nth-child(2) > th:nth-child(4),
+table.t-employeelist > tbody > tr > td:nth-child(1),
+table.t-employeelist > tbody > tr > td:nth-child(2),
+table.t-employeelist > tbody > tr > td:nth-child(3),
+table.t-employeelist > tbody > tr > td:nth-child(4) {
+    text-align: left;
+}
+
+table.t-permission-employeelist > thead > tr:nth-child(1) > th,
+table.t-permission-employeelist > thead > tr:nth-child(2) > th:nth-child(1),
+table.t-permission-employeelist > thead > tr:nth-child(2) > th:nth-child(2),
+table.t-permission-employeelist > thead > tr:nth-child(2) > th:nth-child(3),
+table.t-permission-employeelist > thead > tr:nth-child(2) > th:nth-child(4),
+table.t-permission-employeelist > tbody > tr > td:nth-child(1),
+table.t-permission-employeelist > tbody > tr > td:nth-child(2),
+table.t-permission-employeelist > tbody > tr > td:nth-child(3),
+table.t-permission-employeelist > tbody > tr > td:nth-child(4) {
+    text-align: left;
+}
+
+.l-page-ttl_text img {
+    margin-right: 20px;
+}
+
+.group-checkbox-permission {
+    display: flex;
+    align-items: center;
+}
+
+.group-checkbox-permission input {
+   margin-left: 4px;
+}

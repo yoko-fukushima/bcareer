@@ -1,0 +1,175 @@
+﻿@charset "UTF-8";
+
+.viewModalScreenLock {
+    height: 100%;
+    left: 0px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(192, 192, 192, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.viewModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    width: 40%;
+    height: 55%;
+    border-radius: 3px 3px 0px 0px;
+    min-width: 400px;
+}
+
+.viewModalHead {
+    height: 40px;
+    background-color: #64a7b1;
+    position: relative;
+    border-radius: 3px 3px 0px 0px;
+    margin: 1px;
+}
+
+    .viewModalHead label {
+        color: white;
+        font-size: 24px;
+        text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+viewModalTableDiv {
+    padding: 30px 20px 20px;
+    border-top: solid 1px;
+    border-bottom: solid 1px;
+    border-color: #fff;
+}
+
+.viewModalTableFrame {
+    border: 2px solid #555;
+    background-color: #fff;
+}
+
+.viewModalTableHead {
+    padding: 5px 5px;
+    background-color: #e4e4e4;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 2px solid #555;
+    border-right: 1px solid #6f6f6f;
+}
+
+.viewModalTableData {
+    border: 1px solid #6f6f6f;
+    text-align: center;
+}
+
+.viewModalTableParent {
+    padding: 30px;
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.viewModalButtonDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    border-top: solid 1px #fff;
+}
+
+.viewModalButtonDiv_Wide {
+    height: 80px !important;
+}
+
+.viewModalAttentionText {
+    position: absolute;
+    bottom: 44px;
+}
+
+.remandFormItems {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+
+.remandFormItems_title {
+    font-weight: bold;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.remandFormItems_answer {
+    width: 80%;
+    text-align: left;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.l-note-add {
+    font-size: 14px;
+    padding: 0 20px 20px 0;
+    text-align: center;
+}
+
+.l-note {
+    padding-bottom: 0 !important;
+}
+
+.viewModalComment {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    width: 60%;
+    height: 750px;
+    border-radius: 3px 3px 0px 0px;
+    min-width: 400px;
+}
+
+#saved-comment-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px !important;
+}
+
+#saved-comment-table th {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    font-size: 16px;
+}
+
+#saved-comment-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+#saved-comment-table th {
+    background-color: #d92d2d;
+    color: white;
+    text-align: center;
+}
+
+#saved-comment-table .highlight {
+    background-color: #ffe6cc;
+    color: rgba(0, 0, 0, 0.75) !important;
+}
+
+#saved-comment-table .center {
+    text-align: center;
+}
+
+table.target-review tr td:nth-child(7) {
+    white-space: nowrap;
+}

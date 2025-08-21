@@ -1,0 +1,293 @@
+﻿/*parent css*/
+
+.section {
+    margin-top: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+    .section h2 {
+        font-size: 18px;
+        color: #908888;
+        font-weight: normal;
+    }
+
+    .section.buttons {
+        margin-bottom: 10px;
+    }
+
+        .section.buttons.btn {
+            background: #3498db;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+    .section textarea {
+        width: 100%;
+        border: 1px solid #ddd;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    .section table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        background-color: white;
+    }
+
+        .section table th,
+        .section table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .section table th {
+            background: #e8e6e6 !important;
+            text-align: center !important;
+        }
+.row-container-aftersixm {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 1px solid #ddd;
+}
+
+.label-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.label-bar {
+    width: 10px;
+    height: 27px;
+    background-color: #f4b400;
+    margin-right: 10px;
+}
+
+.label-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.left-label {
+    display: flex;
+    align-items: center;
+}
+
+.bar {
+    width: 4px;
+    height: 16px;
+    background-color: orange;
+    margin-right: 8px;
+}
+
+.textarea-size {
+    border: none !important;
+}
+
+.section textarea {
+    background-color: white;
+}
+
+.section {
+    background-color: inherit;
+    box-shadow: none;
+}
+
+.l-breadcrumb {
+    padding: 0 10px !important;
+    margin-left: 50px !important;
+    margin-top: 20px !important;
+    margin-bottom: -10px !important;
+}
+
+.mar-b-20 {
+    margin-bottom: 20px !important;
+}
+
+.flex-center {
+    justify-content: center !important;
+    gap: 10px !important;
+}
+
+
+/*dashboard*/
+
+.next-plan-section {
+    width: 75%;
+}
+
+.next-plan {
+    font-weight: bolder;
+}
+
+.no-next-plan {
+    width: 35px;
+    padding-top: 5px;
+}
+
+.l-body-plan {
+    border-collapse: collapse;
+    border: none;
+    background-color: white;
+}
+
+.todo-section {
+    width: 65%;
+}
+
+.l-body-todo {
+    align-items: center;
+    background-color: white;
+    border-collapse: collapse;
+    border: none;
+    margin-top:15px !important;
+}
+
+table tr:nth-child(even), table tr:nth-child(odd) {
+    background-color: inherit !important;
+}
+
+.todo-status {
+    width: 15px;
+    text-align: left;    
+}
+.icon-todo-status{
+    max-width:2px;
+}
+
+.section table th,
+.section table td {
+    border: none;
+    padding: 10px;
+    text-align: left;
+}
+
+.sheet1on1-section table {
+    border-collapse: separate;
+    border-spacing: 0 1px;
+    background-color: darkgray;
+}
+
+    .sheet1on1-section table th,
+    .sheet1on1-section table td {
+        background-color: white;
+        padding: 10px;
+    }
+
+.l-body-sheet-1on1 {
+}
+
+.sheet1on1-section {
+    width: 40%;
+}
+
+.button-status {
+    min-width: 10px;
+}
+
+.section textarea {
+    background-color: white;
+}
+
+.section {
+    background-color: inherit;
+    box-shadow: none;
+}
+
+.ideal-6month {
+    background-color: white;
+}
+
+.form-item_ttl {
+    display: block !important;
+}
+.container{
+    padding:unset;
+}
+
+.wrap-form-sheet1on1 {
+    padding-top: 10px;
+    width: 100%;
+}
+.l-breadcrumb {
+    padding: 0 10px !important;
+    margin-left: 0px !important;
+    margin-bottom: 30px !important;
+    margin-top: 10px !important;
+    font-weight:normal !important;
+}
+.todo-section table tr td {
+   max-width:200px;
+}
+.l-row-dashboard {
+    border: none !important;
+}
+.todo-title-h2 {
+    font-size: 18px;
+    color: #908888;
+    font-weight: normal;
+}
+.todo-title{
+    margin-bottom:15px;
+}
+.todo-section {
+    padding: 15px;
+    padding-left:16px;
+    margin-top:20px;
+}
+.warning-status {
+    width: 5%;
+}
+
+.icon-todo-status {
+    width: 5%;
+}
+
+.todo-duedate {
+    max-width: 5px;
+    width: 15%;
+}
+
+.todo-content {
+    width: 70%;
+    color: #161515
+}
+.icon-warning-deadline {
+    font-size: 20px;
+    color: red;
+}
+/**/
+.form-item input {
+margin-left:unset !important;
+}
+
+.form-item .form-item_ttl {
+    margin-right: 11px !important;
+}
+
+.form-item-popup {
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: white;
+    margin-left:unset !important;
+    margin-right:unset !important;
+}
+.wrap-form-sheet1on1 {
+    overflow:unset;
+}
+.wrap-content-sheet1on1{
+    height:unset;
+}
+.l-page-ttl-wrapp{
+    position:unset !important;
+}

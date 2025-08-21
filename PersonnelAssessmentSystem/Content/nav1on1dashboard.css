@@ -1,0 +1,128 @@
+﻿.hightlight-point {
+    border-left: 5px solid #f3960f !important;
+}
+
+#DateFrom, #DateTo {
+    width: 84px;
+}
+
+#DateFrom {
+    margin-right: 0px;
+}
+
+.duedate-item {
+    margin-bottom: 10px;
+}
+
+.l-top-dashboard-nav {
+    padding: 20px 24px !important;
+    justify-items: end;
+}
+
+.home-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    justify-items: flex-start;
+    width: 181px;
+}
+
+    .home-link i {
+        margin-right: 5px;
+    }
+
+.icon-home {
+    font-size: 28px;
+    color: #444;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li a::before {
+    position: unset;
+    border-top: none;
+}
+
+.background-color-hoverul:hover {
+    background-color: #f4b400;
+}
+
+li:has(> a.active) {
+    background-color: #f4b400;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li a {
+    display: unset;
+    width: 150px;
+}
+
+    .nav_drawer_menu .nav_drawer_nav_1on1 li ul li a::before {
+        content: unset;
+        width: 150px;
+    }
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li {
+    padding: 10px 0;
+    text-align: right;
+    line-height: 150%;
+    width: 150px;
+}
+
+    .nav_drawer_menu .nav_drawer_nav_1on1 li ul li a:hover {
+        color: white;
+    }
+
+#targetDateDashboard {
+    width: 181px;
+    display: flex;
+    gap: 8px;
+}
+
+.line-between {
+    padding-top: 8px;
+}
+
+.error-message-dashboard {
+    display: none;
+    color: red;
+    font-size: 13px;
+}
+
+.text-danger {
+    color: red;
+}
+
+.input-duedate-sidebar, .input-duedate-sidebar {
+    border: 1px solid #ccc !important;
+}
+
+.l-breadcrumb {
+    color: #555;
+}
+
+@media screen and (max-width: 1440px) {
+    .l-wrapp-colomn1on1-dashboard .column-sidebar {
+        width: 16%;
+    }
+
+    .popup {
+        top: 28% !important;
+        left: 25% !important;
+        width: 47% !important;
+        height: 45% !important;
+    }
+
+    .form-item-popup {
+        margin-top: 4.5% !important;
+    }
+
+    .popup-createSheet {
+        top: 22% !important;
+    }
+
+    .viewModal {
+        top: 40% !important;
+    }
+
+    .list-sheet-table {
+        max-height: 190px !important;
+    }
+}

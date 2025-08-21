@@ -1,0 +1,107 @@
+﻿.hightlight-point {
+    border-left: 10px solid #F4B400 !important;
+}
+
+#DateFrom, #DateTo {
+    width: 84px;
+}
+
+#DateFrom {
+    margin-right: 0px;
+}
+
+.duedate-item {
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 112px !important;
+    height: 30px !important;
+    text-align: center !important;
+    border-radius: 7px !important;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li a::before {
+    position: unset;
+    border-top: none;
+}
+
+.l-wrapp-colomn1on1 {
+    height: 100vh;
+}
+
+li:has(> a.active) {
+    background-color: #f4b400;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li a {
+    display: unset;
+    width: 150px;
+}
+
+    .nav_drawer_menu .nav_drawer_nav_1on1 li ul li a::before {
+        content: unset;
+        width: 150px;
+    }
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul li {
+    padding: 10px 0;
+    text-align: right;
+    line-height: 150%;
+    width: 150px;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li ul {
+    padding-left: 70px;
+}
+
+.nav_drawer_menu .nav_drawer_nav_1on1 li {
+    padding-bottom: 40px;
+}
+
+    .nav_drawer_menu .nav_drawer_nav_1on1 li ul li a:hover {
+        color: white;
+    }
+
+.error-message {
+    display: none;
+    color: red;
+    font-size: 13px;
+}
+
+.text-danger {
+    color: red;
+}
+
+.link-align-end:hover {
+    background-color: #f4b400 !important;
+}
+
+.input-duedate-sidebar, .input-duedate-sidebar {
+    border: 1px solid #ccc;
+}
+
+.l-breadcrumb {
+    color: #555;
+}
+
+.nav_drawer_menu .nav_drawer_nav_wrapper {
+    height: unset !important;
+}
+
+@media screen and (max-width: 1440px) {
+    input, textarea {
+        width: 45% !important;
+        height: 30px !important;
+        text-align: center !important;
+        border-radius: 7px !important;
+    }
+
+    .nav_drawer_menu .nav_drawer_nav {
+        padding: 50% 8%;
+    }
+
+        .nav_drawer_menu .nav_drawer_nav li ul {
+            margin: 10px 0px 10px -2.5em;
+        }
+}

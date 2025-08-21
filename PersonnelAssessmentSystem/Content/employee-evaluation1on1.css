@@ -1,0 +1,100 @@
+﻿.employee-form {
+    margin-bottom: 10px;
+}
+
+.t-employeelist-header {
+    width: 25%;
+    height: 65px;
+}
+
+.filter-hidden {
+    display: none;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+}
+
+.fiter-input {
+    width: 132px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.display-name {
+    display: flex;
+    padding: 10px 0px;
+    font-size: 14px !important;
+    color: #3e3939;
+}
+
+    .display-name span {
+        font-weight: 500 !important;
+    }
+
+    .display-name strong {
+        font-weight: 500 !important;
+    }
+
+    .display-name .fa, .fas {
+        font-weight: 900 !important;
+    }
+
+.sort-display-name {
+    font-weight: bold;
+    position: relative;
+}
+#sortPopup {
+    left: 390px;
+    top: 200px;
+}
+
+.filter-display-name {
+    font-weight: bold;
+    display: flex;
+}
+
+.header {
+    display: flex;
+    padding-left: 10px;
+    text-align: center;
+    justify-content: center;
+    font-weight: normal !important;
+    color: #3e3939;
+}
+
+.icon-filter {
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+.icon-table {
+    margin-left: 3px;
+}
+.l-body-employee1on1 {
+    background-color: white !important;
+    text-align: center !important;
+}
+.l-head-employee1on1 {
+    background-color: darkgray !important;
+}
+.l-wrap-top-content {
+    margin-top: 100px;
+    margin-left: 40px;
+    width: 80%;
+}
+
+.l-page1on1-subttl {
+    border-left: 8px solid #f4b400 !important;
+    padding-left: 20px;
+    margin-bottom: 50px;
+    font-weight: normal;
+    color:#777;
+}
+.l-breadcrumb {
+    padding: 0 10px;
+    margin-left:0px;
+    margin-bottom:30px;    
+}
+.l-wrapp-colomn1on1 {
+    height:unset !important;
+}

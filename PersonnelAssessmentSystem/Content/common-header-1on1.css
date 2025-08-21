@@ -1,0 +1,5 @@
+﻿.btn:hover, .btn:focus {
+    color: black;
+    background-color: #ebebeb;
+    border: 1px solid black;
+}

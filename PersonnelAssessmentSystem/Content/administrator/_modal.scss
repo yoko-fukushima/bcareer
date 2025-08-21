@@ -1,0 +1,203 @@
+﻿/* ローディングモーダル */
+#modal {
+     z-index: 10;
+     display: none;
+     position: fixed;
+     width: 100%;
+     min-height: 100%;
+     top: 0;
+     left: 0;
+     margin: auto;
+     text-align: center;
+     background-color:rgba(192,192,192,0.9);
+}
+#modal-loading-gif {
+     padding: 20px;
+     background-color:rgba(255,255,255,1);
+     position: fixed;
+     margin: auto;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     -webkit-transform: translate(-50%, -50%); /*（Safari用） */
+}
+
+/* 確認モーダル */
+#modal-confirmation {
+    z-index: 10;
+    display: none;
+    position: fixed;
+    width: 100%;
+    min-height: 100%;
+    top: 0;
+    left: 0;
+    margin: auto;
+    text-align: center;
+    background-color:rgba(192,192,192,0.9);
+}
+#modal-confirmatio-containtes {
+    opacity: 1;
+    width: 280px;
+    background-color:rgba(255,255,255,1);
+    position: fixed;
+    margin: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%); /*（Safari用） */
+}
+#modal-confirmation-head{
+    color: white;
+    background-color: #ca3935;
+    display:-webkit-box;
+    display:-ms-flexbox;
+    display:flex;
+}
+#modal-confirmation-title {
+    margin-top: 10px;
+    margin-bottom: 7.5px;
+    margin-left: 20px;
+    width: 240px;
+    height: 1.5em;
+    text-align:left;
+}
+#modal-confirmation-button-close {
+    margin-top: 10px;
+    margin-right: 10px;
+}
+#modal-confirmation-button-close:hover {
+    color: #333333;
+}
+#modal-confirmation-body {
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    width: 240px;
+    color: black;
+    text-align:left;
+}
+#modal-onfirmation-body-buttons {
+    margin: 20px;
+}
+#modal-confirmation-button-ok,
+#modal-confirmation-button-ng {
+    margin: 0px 5px;
+}
+
+
+.viewModalScreenLock {
+    height: 100%;
+    left: 0px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(192, 192, 192, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.viewModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    width: 40%;
+    border-radius: 3px 3px 0px 0px;
+    min-width: 400px;
+}
+
+.viewModalHead {
+    height: 64px;
+    background-color: $dark-cyan-blue;
+    position: relative;
+    border-radius: 3px 3px 0px 0px;
+    margin: 1px;
+}
+
+.viewModalHead label {
+    color: white;
+    font-size: 24px;
+    text-align: left;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding-left: 12px;
+}
+
+.viewModalTableDiv {
+    padding: 30px 20px 20px;
+    border-top: solid 1px;
+    border-bottom: solid 1px;
+    border-color: #fff;
+}
+
+.viewModalTableFrame {
+    border: 2px solid #555;
+    background-color: #fff;
+}
+
+.viewModalTableHead {
+    padding: 5px 5px;
+    background-color: #e4e4e4;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 2px solid #555;
+    border-right: 1px solid #6f6f6f;
+}
+
+.viewModalTableData {
+    border: 1px solid #6f6f6f;
+    text-align: center;
+}
+
+.viewModalTableParent {
+    padding: 30px;
+    height: 100%;
+}
+
+.viewModalButtonDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    border-top: solid 1px #fff;
+}
+
+.viewModalButtonDiv_Wide {
+    height: 80px !important;
+}
+
+.viewModalAttentionText {
+    position: absolute;
+    bottom: 44px;
+}
+
+.remandFormItems {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+
+.remandFormItems_title {
+    font-weight: bold;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.remandFormItems_answer {
+    width: 80%;
+    text-align: left;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.wide {
+    width: 100%;
+}

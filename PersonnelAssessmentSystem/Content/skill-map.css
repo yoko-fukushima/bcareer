@@ -1,0 +1,450 @@
+﻿table {
+    border: none;
+    border-collapse: collapse;
+}
+
+    table th,
+    table td {
+        padding: 10px;
+        text-align: center;
+        border-right: 1px solid #aaa;
+        border-bottom: 1px solid #aaa;
+    }
+
+    table thead tr:first-child td,
+    table thead tr:first-child th {
+        border-top: 1px solid #aaa;
+    }
+
+    table tr td:first-child,
+    table tr th:first-child {
+        border-left: 1px solid #aaa;
+    }
+
+    table th {
+        background-color: #ddd;
+        position: sticky;
+        top: 0;
+    }
+
+    table tbody tr th:first-child {
+        background-color: #ddd;
+        position: sticky;
+        left: 0;
+    }
+
+.evaluation-criteria-dropdown * {
+    width: auto !important;
+    margin: 0 !important;
+}
+
+.evaluation-criteria-dropdown {
+    display: flex;
+    width: 100%;
+    margin: auto;
+}
+
+    .evaluation-criteria-dropdown > div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+.btn-above {
+    margin-bottom: 16px !important;
+}
+
+.menu {
+    width: 300px;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+    .menu ul {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    .menu .menu-title {
+        font-weight: bold;
+        padding-left: 5px;
+        border-left: 8px solid #005060;
+        margin: 30px auto;
+        line-height: 30px;
+    }
+
+        .menu .menu-title:not(:first-child) {
+            margin-top: 60px;
+        }
+
+    .menu a {
+        text-decoration: none;
+        color: #666;
+        padding: 5px 10px;
+        display: block;
+        line-height: 30px;
+    }
+
+        .menu a:hover {
+            color: white;
+            background: #33737f;
+            border-radius: 3px;
+        }
+
+        .menu a.active {
+            background: #005060;
+            color: white;
+            display: block;
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+
+.main-content {
+    flex: 1 0 auto;
+}
+
+.l-breadcrumb {
+    margin-left: 0 !important;
+}
+
+table.setting-assessee {
+    border-collapse: separate;
+    width: 500px;
+    border-top: 0;
+    border-left: 0;
+    background-color: #fff;
+    box-sizing: border-box;
+    table-layout: fixed;
+    margin: auto;
+}
+
+    table.setting-assessee thead th {
+        width: 100px;
+    }
+
+        table.setting-assessee thead th:first-child {
+            width: 200px;
+        }
+
+    table.setting-assessee th.diagonalFalling {
+        background: linear-gradient(to right top, #ddd 0%,#ddd 49.9%,#aaa 50%,#aaa 51%,#ddd 51.1%,#ddd 100%);
+        position: sticky;
+        top: 0;
+        left: 0;
+        z-index: 9;
+    }
+
+        table.setting-assessee th.diagonalFalling .left-bot {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            padding: 5px;
+            border: none;
+        }
+
+        table.setting-assessee th.diagonalFalling .right-top {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 5px;
+            border: none;
+        }
+
+    table.setting-assessee thead tr:first-child div {
+        border: none;
+    }
+
+table.evaluation-criteria {
+    margin-left: -50px;
+}
+
+table.evaluation-criteria th.diagonalFalling .right-top {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px;
+    border: none;
+}
+
+table.evaluation-criteria div,
+table.evaluation-criteria i {
+    border: none;
+}
+
+table.evaluation-criteria td:nth-child(2n) {
+    border-left: 1px solid #aaa;
+}
+
+    table.evaluation-criteria td:nth-child(2n) input {
+        text-align: center;
+    }
+
+    .table-wrapper {
+        width: 1000px;
+        height: auto;
+        max-height: 500px;
+        overflow: auto;
+        margin: auto;
+    }
+
+.check label {
+    display: block;
+}
+
+.form-item:has( .hide-label) label {
+    display: none;
+}
+
+.btn-center {
+    position: absolute;
+    top: -20px;
+    right: -28px;
+    width: auto;
+}
+
+.btn-right {
+    justify-content: flex-end;
+}
+
+.btn-above * {
+    padding: 0 4px;
+}
+
+.btn-above span,
+.btn-above-criteria span {
+    cursor: pointer;
+}
+
+.error-message {
+    font-size: 15px;
+    color: #b94a48;
+    margin: 10px 0px 0px 0px;
+}
+
+table.evaluation-criteria tr th:first-child,
+table.evaluation-criteria tr th:last-child,
+table.evaluation-criteria tr td:last-child,
+table.evaluation-criteria tr td:first-child {
+    border: none;
+    background-color: #f5f5f4;
+}
+
+table.evaluation-criteria tr td:first-child {
+    cursor: grab;
+}
+
+table.evaluation-criteria tr td:last-child {
+    cursor: pointer;
+}
+
+table.evaluation-criteria th:first-child {
+    width: 50px;
+}
+
+table.evaluation-criteria th:nth-child(2) {
+    width: 150px;
+    border: 1px solid #aaa;
+}
+
+table.evaluation-criteria th:nth-child(3) {
+    border: 1px solid #aaa;
+}
+
+table.evaluation-criteria th:nth-child(4) {
+    width: 150px;
+    border: 1px solid #aaa;
+}
+
+table.evaluation-criteria th:last-child {
+    width: 50px;
+}
+
+table.evaluation-criteria tr td input {
+    width: 100%;
+}
+
+table.evaluation-criteria tr td:nth-of-type(3) input {
+    text-align: left;
+}
+
+/*Common CSS*/
+.table-wrapper-skill-map {
+    width: 1000px;
+    margin: auto;
+}
+
+.evaluation-grade-sub-title {
+    width: 100% !important;
+}
+
+#modal-confirmation {
+    z-index: 11;
+}
+
+.form-item .form-item_answer {
+    padding-left: 0;
+}
+
+.btn-above-criteria {
+    width: 78% !important;
+}
+
+    .btn-above-criteria span i {
+        padding-right: 4px;
+    }
+
+table.t-evaluation-grade {
+    margin: 0 auto !important;
+    width: 100% !important;
+    table-layout: fixed;
+}
+
+.skill-map-input-form {
+    width: 100% !important;
+    margin: auto !important;
+}
+
+.w-70 {
+    width: 70% !important;
+    margin: unset !important;
+}
+
+.w-20 {
+    width: 20% !important;
+    margin: unset !important;
+}
+
+table.stage-setting-detail {
+}
+
+
+table.major i.fa,
+table.major .icon-drag-content {
+    border: none;
+}
+
+table.major th {
+    position: unset;
+}
+
+table.major tr *,
+table.middle tr *,
+table.small tr *,
+table.skill tr * {
+    border: none;
+}
+
+
+.text-left {
+    text-align: left;
+}
+
+.pl-15 {
+    padding-left: 15px;
+}
+
+.setting-overview {
+    width: 30%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-bottom: 40px;
+    margin-left: -3%;
+    table-layout: fixed;
+    word-wrap: break-word;
+    word-break: break-word;
+    white-space: normal;
+}
+
+    .setting-overview tr th:first-child,
+    .setting-overview tr td:first-child {
+        border: none;
+        background-color: #f5f5f4;
+        text-align: right;
+    }
+
+    .setting-overview th,
+    .setting-overview td {
+        text-align: center;
+    }
+
+table.setting-overview th:nth-child(2n) {
+    border-left: 1px solid #aaa;
+    width: 10%;
+    vertical-align: bottom;
+    padding: 10px;
+}
+
+table.setting-overview th:nth-child(3n) {
+    border-left: 1px solid #aaa;
+    width: 80%;
+}
+
+table.setting-overview td:nth-child(2n) {
+    border-left: 1px solid #aaa;
+}
+
+
+.setting-overview tbody tr {
+    background-color: #fff;
+}
+
+    .setting-overview tbody tr:hover {
+        background-color: #f2f2f2;
+    }
+
+.setting-overview .header-title {
+    font-weight: bold;
+}
+
+.setting-overview td:first-child {
+    text-align: center;
+}
+
+.t-basicSetting-flex {
+    width: auto;
+    margin-left: -70px
+}
+
+table.t-basicSetting-flex th:first-child {
+    width: 70px;
+}
+
+table.t-basicSetting-flex th:nth-child(2n) {
+    width: 120px;
+}
+table.t-basicSetting-flex th:nth-child(3n) {
+    width: 170px;
+}
+table.t-basicSetting-flex th:nth-child(4n),
+table.t-basicSetting-flex th:nth-child(5n) {
+    width: 70px;
+}
+
+table.t-basicSetting-flex th:nth-child(6n) {
+    width: 470px;
+}
+
+.t-basicSetting-flex td {
+    text-align: left;
+}
+
+.overview-setting-sub-title {
+    margin: 20px 0px 10px auto;
+}
+
+.setting-overview tr td:first-child {
+    cursor: grab;
+}
+
+.remove-row {
+    cursor: pointer;
+}
+
+.error-stage {
+    width: 100%;
+}
+
+.overflow-td{
+    margin: 0 -200px;
+}

@@ -1,0 +1,26 @@
+﻿.format-salary {
+    width: 55%;
+}
+
+.payroll-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+}
+
+.payroll-name .ex-form-label {
+    padding: 10px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 3px; 
+}
+
+.text-year {
+    white-space: nowrap;
+    font-weight: bold;
+}
+

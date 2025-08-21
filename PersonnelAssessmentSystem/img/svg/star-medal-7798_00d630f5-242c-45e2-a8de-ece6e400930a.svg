@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-labelledby="title"
+aria-describedby="desc" role="img" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Star Medal</title>
+  <desc>A flat styled icon from Orion Icon Library.</desc>
+  <path data-name="layer3"
+  fill="#145ddc" d="M50.973 1H11v12h39.996l-.023-12z"></path>
+  <path data-name="layer2" d="M47 23c1.947-1.946 4-4 4-8v-2H11v2c0 4 2.037 6.055 3.986 8L28.2 36.219l2.79-5.654 2.884 5.845.044-.041z"
+  fill="#8eabe0"></path>
+  <path data-name="layer1" fill="#a0d7f4" d="M46.986 42.19L35.93 40.583l-2.06-4.174-2.884-5.845-2.789 5.655-2.154 4.364-11.057 1.607 8 7.798-1.888 11.01 9.888-5.198 9.889 5.198-1.889-11.01 8-7.798z"></path>
+  <path data-name="opacity" d="M11 11v4c0 4 2.037 6.055 3.986 8L28.2 36.219l-2.154 4.364-11.06 1.607 8 7.8L21.1 61l9.889-5.2.014.007V1H11z"
+  fill="#000064" opacity=".1"></path>
+</svg>

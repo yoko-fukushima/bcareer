@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PersonnelAssessmentSystem", "PersonnelAssessmentSystem\PersonnelAssessmentSystem.vbproj", "{05587177-0480-4966-90D0-B11009ABD9A7}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PersonnelAssessmentSystemTests", "PersonnelAssessmentSystemTests\PersonnelAssessmentSystemTests.vbproj", "{B97B3815-1E9C-4706-88C8-A3A75459DEE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05587177-0480-4966-90D0-B11009ABD9A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05587177-0480-4966-90D0-B11009ABD9A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05587177-0480-4966-90D0-B11009ABD9A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05587177-0480-4966-90D0-B11009ABD9A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B97B3815-1E9C-4706-88C8-A3A75459DEE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B97B3815-1E9C-4706-88C8-A3A75459DEE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B97B3815-1E9C-4706-88C8-A3A75459DEE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B97B3815-1E9C-4706-88C8-A3A75459DEE5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00AD6D1D-191A-43DA-866F-FF7593633761}
+	EndGlobalSection
+EndGlobal

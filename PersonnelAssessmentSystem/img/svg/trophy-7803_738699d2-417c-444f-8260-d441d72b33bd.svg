@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-labelledby="title"
+aria-describedby="desc" role="img" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Trophy</title>
+  <desc>A flat styled icon from Orion Icon Library.</desc>
+  <path data-name="layer2"
+  d="M31 56a1 1 0 0 1-1-1V35a1 1 0 0 1 2 0v20a1 1 0 0 1-1 1z" fill="#deb41c"></path>
+  <path data-name="layer1" d="M49 1v16a18 18 0 0 1-18 18 18 18 0 0 1-18-18V1z"
+  fill="#d8bb2f"></path>
+  <path data-name="layer2" d="M13 13c-3.482 0-6.2-.987-8.074-2.935A11.692 11.692 0 0 1 2.033 3H13V1H1a1 1 0 0 0-1 .96c-.01.23-.193 5.662 3.469 9.48C5.737 13.8 8.943 15 13 15z"
+  fill="#deb41c"></path>
+  <path data-name="opacity" d="M31 56a1 1 0 0 1-1-1V35a1 1 0 0 1 2 0v20a1 1 0 0 1-1 1zM13 13c-3.482 0-6.2-.987-8.074-2.935A11.692 11.692 0 0 1 2.033 3H13V1H1a1 1 0 0 0-1 .96c-.01.23-.193 5.662 3.469 9.48C5.737 13.8 8.943 15 13 15z"
+  fill="#000064" opacity=".1"></path>
+  <path data-name="layer2" d="M62 1.96A1 1 0 0 0 61 1H49v2h10.966a11.688 11.688 0 0 1-2.892 7.063C55.2 12.013 52.482 13 49 13v2c4.056 0 7.262-1.2 9.53-3.563C62.191 7.62 62.009 2.19 62 1.96z"
+  fill="#deb41c"></path>
+  <path data-name="layer1" d="M45 61H17a5.992 5.992 0 0 1 6-6h16a5.992 5.992 0 0 1 6 6z"
+  fill="#d8bb2f"></path>
+  <path data-name="opacity" d="M13 1v16a18 18 0 0 0 18 18V1zm18 54h-8a5.992 5.992 0 0 0-6 6h14z"
+  fill="#000064" opacity=".1"></path>
+</svg>

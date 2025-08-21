@@ -1,0 +1,10 @@
+[
+  {
+    "inputFile": "Content/employee/style.scss",
+    "outputFile": "Content/employee/style.css"
+  },
+  {
+    "inputFile": "Content/administrator/style.scss",
+    "outputFile": "Content/administrator/style.css"
+  }
+]

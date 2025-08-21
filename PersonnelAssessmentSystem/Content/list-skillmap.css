@@ -1,0 +1,47 @@
+﻿table.table-preferences {
+    border-collapse: collapse;
+}
+
+    table.table-preferences thead th {
+        border: 1px solid #aaa;
+        background-color: #ddd;
+        text-align: center;
+        padding: 8px;
+        font-weight: bold;
+    }
+
+    table.table-preferences tbody tr {
+        border: 1px solid #ddd;
+    }
+
+    table.table-preferences td {
+        padding: 8px;
+        text-align: left;
+        background-color: white;
+        border: 1px solid #aaa;
+    }
+
+    table.table-preferences tbody tr:hover {
+        background-color: #f0f0f0;
+        cursor: pointer; 
+    }
+
+    table.table-preferences td:first-child {
+        text-align: center;
+        font-weight: bold;
+    }
+
+#add {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.table-wrapper-skill-map span{
+    display: flex;
+    justify-content: end;
+    padding: 16px;
+}
+
+.table-wrapper-skill-map span i {
+    margin-right: 4px
+}

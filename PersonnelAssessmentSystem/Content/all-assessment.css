@@ -1,0 +1,129 @@
+﻿.flex-left {
+    display: flex;
+    justify-content: left;
+}
+
+#year-all-assessment {
+    border-radius: 10px;
+    height: 40px;
+}
+
+.assessment-content {
+    font-size: 24px;
+    font-weight: bold;
+    color: red !important;
+}
+
+table.t-all-process {
+    width: 100%;
+    max-width: 1124px;
+    margin: 0 auto;
+    margin-bottom: 60px;
+    font-size: 14px;
+    background-color: #fff;
+    border: 2px solid #555;
+}
+
+    table.t-all-process tr.darkbg {
+        background-color: #e4e4e4;
+    }
+
+    table.t-all-process tr th {
+        text-align: center;
+        border-bottom: 2px solid #6f6f6f;
+    }
+
+        table.t-all-process tr th.t-all-item {
+            padding-left: 6px;
+            text-align: left;
+        }
+
+    table.t-all-process tr td {
+        width: 6%;
+        text-align: center;
+        padding: 10px 0;
+        border-bottom: 2px solid #6f6f6f;
+    }
+
+        table.t-all-process tr td img.icon-user-all-progress {
+            background-color: whitesmoke;
+            width: 54%;
+        }
+
+.filter-and-sort-allassessment {
+    display: flex;
+    margin-top: 20px;
+}
+
+    .filter-and-sort-allassessment .sort-display-name {
+        position: relative;
+        margin-right: 10px;
+    }
+
+.filter-display-name {
+    position: relative;
+}
+
+    .filter-display-name #filter-popup {
+        display: none;
+        position: absolute;
+        top: 20px;
+        transform: translateX(-50%);
+        z-index: 1050;
+        background: white;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        padding: 20px;
+        border-radius: 8px;
+        min-width: 260px;
+    }
+
+#filter-popup {
+    width: 330px
+}
+
+    #filter-popup .flex-center {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 8px;
+    }
+
+.flex-center .filter-input-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.filter-input-box > label {
+    margin-right: 10px;
+    margin-bottom: 6px;
+}
+
+.filter-input-box > input {
+    width: 221px;
+    margin-bottom: 10px;
+}
+
+.filter-input-box:nth-child(4) > label {
+    margin-right: 42px;
+}
+
+.filter-input-box:nth-child(3) > label, .filter-input-box:nth-child(2) > label, .filter-input-box:nth-child(1) > label {
+    margin-right: 24px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.l-page-ttl_text img {
+    margin-right: 20px;
+}
+.clear-filter {
+    padding: 5px;
+    border-radius:4px;
+    margin-right: 18px;
+    font-size: 16px;
+    width:90px
+}
